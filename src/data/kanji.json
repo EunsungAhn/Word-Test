@@ -13,6 +13,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "七": {
+    "koreanHanja": "七",
+    "reading": "일곱 칠",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9453a07d38b64477a6925905512959d4",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "万": {
     "koreanHanja": "万",
     "reading": "일만 만",
@@ -26,6 +33,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e2de1992f59948de834d0eacb2e00c5e",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "三": {
+    "koreanHanja": "三",
+    "reading": "석 삼",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2d9fbc7f182047b5ba7fb08d7e1fcf46",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "上": {
     "koreanHanja": "上",
@@ -195,6 +209,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "五": {
+    "koreanHanja": "五",
+    "reading": "다섯 오",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ac7f5f38cb99457392980f7ef712f6f6",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "井": {
     "koreanHanja": "井",
     "reading": "우물 정",
@@ -237,6 +258,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "仇": {
+    "koreanHanja": "仇",
+    "reading": "원수 구",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/7b5f1601c64841589c928f2d7418b04a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "今": {
     "koreanHanja": "今",
     "reading": "이제 금",
@@ -250,6 +278,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1f1075ae80044431a61652c2b00ee18b",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "仏": {
+    "koreanHanja": "佛",
+    "reading": "부처 불",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cd6e89e60e7f45799c87a252e5fdfe64",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "仕": {
     "koreanHanja": "仕",
@@ -370,6 +405,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "伴": {
+    "koreanHanja": "伴",
+    "reading": "짝 반",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5fc00093bafc443d80d0ee1443a27de0",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "伸": {
     "koreanHanja": "伸",
     "reading": "펼 신",
@@ -482,6 +524,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "侮": {
+    "koreanHanja": "侮",
+    "reading": "업신여길 모",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2788daf0bfcb4276b21343d180f199ce",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "便": {
     "koreanHanja": "便",
     "reading": "편할 편, 똥오줌 변",
@@ -566,6 +615,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "倣": {
+    "koreanHanja": "倣",
+    "reading": "본뜰 방",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/29509ceddb4a4bf18daad8f778a7974f",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "値": {
     "koreanHanja": "値",
     "reading": "값 치",
@@ -586,6 +642,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/37432fa438164742829b4eef6722123c",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "偏": {
+    "koreanHanja": "偏",
+    "reading": "치우칠 편",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/eb1c7784d6cf4e0e81967e96dfb894e3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "停": {
     "koreanHanja": "停",
@@ -729,6 +792,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "兆": {
+    "koreanHanja": "兆",
+    "reading": "억조 조",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d33f5a5752a34b9a90d0694a7a8cb478",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "先": {
     "koreanHanja": "先",
     "reading": "먼저 선",
@@ -757,6 +827,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "党": {
+    "koreanHanja": "黨",
+    "reading": "무리 당",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a8213ab2e3e1414a9f643c96d9f081ac",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "入": {
     "koreanHanja": "入",
     "reading": "들 입",
@@ -770,6 +847,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a0661c644c74455ead2b888cc8cab4d3",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "八": {
+    "koreanHanja": "八",
+    "reading": "여덟 팔",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/85fa1d5a063d4c5492716044d60e56e1",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "公": {
     "koreanHanja": "公",
@@ -813,6 +897,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "兼": {
+    "koreanHanja": "兼",
+    "reading": "겸할 겸",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d4dd1c85947440bf8449433d10ba0eeb",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "内": {
     "koreanHanja": "內",
     "reading": "안 내",
@@ -820,12 +911,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "円": {
+    "koreanHanja": "円",
+    "reading": "화폐 단위 엔, 둥글 원",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/81ac6e01cd0c45b88990af0a6928714f",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "再": {
     "koreanHanja": "再",
     "reading": "두 재",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9670ef45f38f4641908948d120fa76d5",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "冒": {
+    "koreanHanja": "冒",
+    "reading": "무릅쓸 모, 선우 이름 묵",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f760434b0d214138b0edcb1970815567",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "冗": {
     "koreanHanja": "冗",
@@ -889,6 +994,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b2101e7a5d564854b5d482d2a1f6da09",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "刀": {
+    "koreanHanja": "刀",
+    "reading": "칼 도",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9bb956d5f7e9401085af177ec8b9d24b",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "分": {
     "koreanHanja": "分",
@@ -988,6 +1100,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "剃": {
+    "koreanHanja": "剃",
+    "reading": "머리 깎을 체",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bc2aed3660fb4d088a0860a9d6b79ca9",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "則": {
     "koreanHanja": "則",
     "reading": "법칙 칙, 곧 즉",
@@ -1030,12 +1149,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "剰": {
+    "koreanHanja": "剩",
+    "reading": "남을 잉",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cb8ac6f6a3c1466bbd17ccdf0689ab0c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "割": {
     "koreanHanja": "割",
     "reading": "벨 할",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/efcf34aa4627491286f99bc55c667c72",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "創": {
+    "koreanHanja": "創",
+    "reading": "비롯할 창",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5f4dfc85b32e4ac58081fe3b7807b636",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "力": {
     "koreanHanja": "力",
@@ -1163,6 +1296,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "匂": {
+    "koreanHanja": "匂",
+    "reading": "향내 내",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/639fd478257d43428af1b76c480ebf26",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "包": {
     "koreanHanja": "包",
     "reading": "쌀 포",
@@ -1183,6 +1323,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/dd8ade0e27ac49319e737cb43e09fd36",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "匠": {
+    "koreanHanja": "匠",
+    "reading": "장인 장",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f22a1f642ceb44848aca7bc04519d6a8",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "匹": {
     "koreanHanja": "匹",
@@ -1212,6 +1359,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "千": {
+    "koreanHanja": "千",
+    "reading": "일천 천",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/3d0b5a278eae4346bf92affd59789b45",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "午": {
     "koreanHanja": "午",
     "reading": "낮 오",
@@ -1225,6 +1379,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a067d15f07e042d4aa747c61c48eef08",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "卑": {
+    "koreanHanja": "卑",
+    "reading": "낮을 비",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c9e3ce1cd9cf48d6b1019c21b967bb04",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "卒": {
     "koreanHanja": "卒",
@@ -1282,6 +1443,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "即": {
+    "koreanHanja": "卽",
+    "reading": "곧 즉",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d2c749ef1c184e38bcbe175743f049c6",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "却": {
+    "koreanHanja": "却",
+    "reading": "물리칠 각",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ffad8eb1e6154fc5aeb4371daf727312",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "卵": {
     "koreanHanja": "卵",
     "reading": "알 란(난)",
@@ -1338,6 +1513,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "双": {
+    "koreanHanja": "雙",
+    "reading": "둘 쌍,쌍 쌍",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/63c85c60527e427ab263259602976769",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "反": {
     "koreanHanja": "反",
     "reading": "돌이킬 반/돌아올 반, 뒤집을 번, 팔 판",
@@ -1393,6 +1575,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/399c25b4daaa4559ae67a4f2e79d19ed",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "叫": {
+    "koreanHanja": "叫",
+    "reading": "부르짖을 규",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bc6eeb3868e347dba1a2dd83014b87cb",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "召": {
     "koreanHanja": "召",
@@ -1471,6 +1660,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "吊": {
+    "koreanHanja": "吊",
+    "reading": "이를 적, 조상할 조",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c1e956befa3243d89f0a8f341f16af72",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "同": {
     "koreanHanja": "同",
     "reading": "한가지 동",
@@ -1548,12 +1744,33 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "呂": {
+    "koreanHanja": "呂",
+    "reading": "성 려(여)/법칙 려(여)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/13b5e6055dc04c798254c474b1972adb",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "呆": {
+    "koreanHanja": "呆",
+    "reading": "어리석을 매",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4b340edac7f94f6ea113cba8ac08dfbb",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "告": {
     "koreanHanja": "告",
     "reading": "고할 고, 뵈고 청할 곡",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b2f2e2528ea149e293c7b030a10f1b91",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "呑": {
+    "koreanHanja": "呑",
+    "reading": "삼킬 탄",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/49275b253587499db6497529d89bbf9d",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "周": {
     "koreanHanja": "周",
@@ -1618,6 +1835,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "唆": {
+    "koreanHanja": "唆",
+    "reading": "부추길 사",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/860bc15fb49e4ea0b723dab482122071",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "唾": {
+    "koreanHanja": "唾",
+    "reading": "침 타",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cf71027144ef447788561e13fa708d44",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "商": {
     "koreanHanja": "商",
     "reading": "장사 상",
@@ -1652,6 +1883,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5d31e23571ea4814b09dcf0b6cf65b68",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "喧": {
+    "koreanHanja": "喧",
+    "reading": "떠들썩할 훤",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/75f8b9e5a77d4674a6fc03bb3a045a51",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "喪": {
     "koreanHanja": "喪",
@@ -1694,6 +1932,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0479332de0754cfda8b4a2596de5e33a",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "噴": {
+    "koreanHanja": "噴",
+    "reading": "뿜을 분",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1a7763b75b8b48b092624da95e7ca1de",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "四": {
     "koreanHanja": "四",
@@ -1842,6 +2087,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "垢": {
+    "koreanHanja": "垢",
+    "reading": "때 구",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c80ceb07785d49c88c2d46ec3c741569",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "埋": {
     "koreanHanja": "埋",
     "reading": "묻을 매",
@@ -1863,6 +2115,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "執": {
+    "koreanHanja": "執",
+    "reading": "잡을 집",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b2edf096acc04aef904524ebe30e4cb4",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "基": {
     "koreanHanja": "基",
     "reading": "터 기",
@@ -1876,6 +2135,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/3e42e90d827446b5bd2871263591c565",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "堅": {
+    "koreanHanja": "堅",
+    "reading": "굳을 견",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/3ad2d72f0a9343e2a9a66109cf3a7d6a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "報": {
     "koreanHanja": "報",
@@ -1891,6 +2157,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "塊": {
+    "koreanHanja": "塊",
+    "reading": "덩어리 괴",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/97927ba6f3934a339821f28911a6cb65",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "塗": {
     "koreanHanja": "塗",
     "reading": "칠할 도/길 도",
@@ -1898,12 +2171,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "塞": {
+    "koreanHanja": "塞",
+    "reading": "변방 새, 막힐 색",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/380f90a4aa764351ac436395e53770d3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "塩": {
     "koreanHanja": "鹽",
     "reading": "소금 염",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c5d3c04363cc430a8956c5152256bcf5",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "塵": {
+    "koreanHanja": "塵",
+    "reading": "티끌 진",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b13d3678a7fd4db4af5e9fa92cd56b22",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "塾": {
     "koreanHanja": "塾",
@@ -1918,6 +2205,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/54d5fb87ad1b4fc89f36e9815697a671",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "墓": {
+    "koreanHanja": "墓",
+    "reading": "무덤 묘",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/775afcac2028477fad568075c92ff96c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "増": {
     "koreanHanja": "增",
@@ -2115,6 +2409,27 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "如": {
+    "koreanHanja": "如",
+    "reading": "같을 여, 말 이을 이",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a28cfb74ff1a4ec8beaa0b6e1c5fe4ad",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "妨": {
+    "koreanHanja": "妨",
+    "reading": "방해할 방",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f6769676cad74a41bd7f66358ab64fcb",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "妬": {
+    "koreanHanja": "妬",
+    "reading": "샘낼 투",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/eb6ca04411ab4bc384c52ab5064140c4",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "妹": {
     "koreanHanja": "妹",
     "reading": "누이 매",
@@ -2262,6 +2577,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "宗": {
+    "koreanHanja": "宗",
+    "reading": "마루 종",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/30370af4523740a88c45b13fc45822fc",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "官": {
     "koreanHanja": "官",
     "reading": "벼슬 관",
@@ -2282,6 +2604,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/919e1a38a3c74f5cbf9471d1bc8149d2",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "宛": {
+    "koreanHanja": "宛",
+    "reading": "완연할 완",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/fdb320b4a9e44b5785dd015b8e95092e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "宝": {
     "koreanHanja": "寶",
@@ -2409,6 +2738,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "審": {
+    "koreanHanja": "審",
+    "reading": "살필 심",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/52f829d2cdd74ca68880e1f70be5385f",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "寮": {
     "koreanHanja": "寮",
     "reading": "동관 료(요)",
@@ -2423,6 +2759,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "寸": {
+    "koreanHanja": "寸",
+    "reading": "마디 촌",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9fb5299c91e74584a15c701f6825f62e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "寺": {
     "koreanHanja": "寺",
     "reading": "절 사, 내시 시",
@@ -2436,6 +2779,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/be0c21571de546c8b8f1ebd75b8e0c70",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "寿": {
+    "koreanHanja": "壽",
+    "reading": "목숨 수",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/49db07d545644da2a0df52413c54712e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "専": {
     "koreanHanja": "專",
@@ -2465,6 +2815,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "尊": {
+    "koreanHanja": "尊",
+    "reading": "높을 존, 술그릇 준",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/07cc9012e24a42d5a36aa6f0ebaa8a6c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "尋": {
     "koreanHanja": "尋",
     "reading": "찾을 심",
@@ -2493,6 +2850,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "尖": {
+    "koreanHanja": "尖",
+    "reading": "뾰족할 첨",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0421e110e315444f8779fa7f25c34f23",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "尚": {
     "koreanHanja": "尙",
     "reading": "오히려 상",
@@ -2506,6 +2870,27 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/8ad198152643414caf06abdf1da43d18",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "尻": {
+    "koreanHanja": "尻",
+    "reading": "꽁무니 고",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b25906114c764ccea37a13206145ad9d",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "尽": {
+    "koreanHanja": "盡",
+    "reading": "다할 진",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1e208ec33cea4e9c8688014af496f9c7",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "尾": {
+    "koreanHanja": "尾",
+    "reading": "꼬리 미",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/6573a2fe3d474726a4d84ef7cbb60796",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "局": {
     "koreanHanja": "局",
@@ -2549,6 +2934,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "層": {
+    "koreanHanja": "層",
+    "reading": "층 층",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/576cdb401c4e4ca3885747ac4ac9d60f",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "履": {
     "koreanHanja": "履",
     "reading": "밟을 리(이)",
@@ -2577,6 +2969,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "峰": {
+    "koreanHanja": "峰",
+    "reading": "봉우리 봉",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/db882d3f9c0c4782ba8335a183e506c6",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "島": {
     "koreanHanja": "島",
     "reading": "섬 도",
@@ -2584,12 +2983,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "崩": {
+    "koreanHanja": "崩",
+    "reading": "무너질 붕",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/75397346322145a297ad9deb41055841",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "嵐": {
     "koreanHanja": "嵐",
     "reading": "남기 람(남)",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f3150623e45c4ed3bcc0c782135a5fb6",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "嶺": {
+    "koreanHanja": "嶺",
+    "reading": "고개 령(영)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/76ea4631fb1c41e4993c8431e767b11c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "川": {
     "koreanHanja": "川",
@@ -2604,6 +3017,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/031a38f1a41744049d7b0d18ea02de31",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "巡": {
+    "koreanHanja": "巡",
+    "reading": "돌 순/순행할 순",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e932f46585664ec79bf1450b35f64ac2",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "工": {
     "koreanHanja": "工",
@@ -2632,6 +3052,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/634ba4a0141f4fc4975282508faf92ce",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "巻": {
+    "koreanHanja": "卷",
+    "reading": "쇠뇌 권",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/00f2bd1646c14240be44ed12b932aa50",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "市": {
     "koreanHanja": "市",
@@ -2710,6 +3137,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "幅": {
+    "koreanHanja": "幅",
+    "reading": "폭 폭, 행전 핍",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/38f3d490afd14e58ab5b5430bf8cb389",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "幕": {
     "koreanHanja": "幕",
     "reading": "장막 막",
@@ -2751,6 +3185,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/01fd58a17ab44118abce4a9bfecee810",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "幻": {
+    "koreanHanja": "幻",
+    "reading": "헛보일 환",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/da2370526d054202af504ff0e774ecee",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "幼": {
     "koreanHanja": "幼",
@@ -2849,6 +3290,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/98f7d97666294e2e85aeaecfee45af69",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "廃": {
+    "koreanHanja": "廢",
+    "reading": "폐할 폐",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/8e36ea379abf4083a7d52dbbd820ac47",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "廊": {
     "koreanHanja": "廊",
@@ -2955,6 +3403,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "彩": {
+    "koreanHanja": "彩",
+    "reading": "채색 채",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/10eb03259dbc4261aa9489af25dcb894",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "彫": {
+    "koreanHanja": "彫",
+    "reading": "새길 조",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e8af828e044b4f51aad7952ac8e0b4f7",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "影": {
     "koreanHanja": "影",
     "reading": "그림자 영",
@@ -3004,6 +3466,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "徐": {
+    "koreanHanja": "徐",
+    "reading": "천천할 서",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/63b6a09cff464463a06c1033e53fe71f",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "徑": {
     "koreanHanja": "徑",
     "reading": "지름길 경",
@@ -3038,6 +3507,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4cd79372ad6244f2a4c9d390bd97ba3c",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "徳": {
+    "koreanHanja": "德",
+    "reading": "덕 덕,큰 덕",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b442a40810494e14bad991e24372d7e9",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "徴": {
     "koreanHanja": "徵",
@@ -3095,6 +3571,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "忠": {
+    "koreanHanja": "忠",
+    "reading": "충성 충",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b09b642065bb46e8997491b00a36f5a5",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "快": {
     "koreanHanja": "快",
     "reading": "쾌할 쾌",
@@ -3151,6 +3634,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "怯": {
+    "koreanHanja": "怯",
+    "reading": "겁낼 겁",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/7ebc37ce7980429db3cb5169a61b7b63",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "恋": {
     "koreanHanja": "戀",
     "reading": "사모할 련",
@@ -3171,6 +3661,20 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/40f32b1cf09644cc8e990cca78d3a7dc",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "恨": {
+    "koreanHanja": "恨",
+    "reading": "한 한",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5a7dd9da8f834ae987c4423450d5bc37",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "恩": {
+    "koreanHanja": "恩",
+    "reading": "은혜 은",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b073873cac9043bc992801d231a7a660",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "恭": {
     "koreanHanja": "恭",
@@ -3242,6 +3746,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "惨": {
+    "koreanHanja": "慘",
+    "reading": "참혹할 참",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/07e5c2f10eae4bae98808dd27096e9bc",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "想": {
     "koreanHanja": "想",
     "reading": "생각 상",
@@ -3256,12 +3767,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "愉": {
+    "koreanHanja": "愉",
+    "reading": "즐거울 유, 구차할 투",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e95b268b48614744902f53732ebd123d",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "意": {
     "koreanHanja": "意",
     "reading": "뜻 의",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ca7fd1a32cbf4636b3a82830a4629f28",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "愚": {
+    "koreanHanja": "愚",
+    "reading": "어리석을 우",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0d8ce5c63a7b4743b1829fa45b3bc47d",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "愛": {
     "koreanHanja": "愛",
@@ -3290,6 +3815,20 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/086fdbc712764a8aafd95615caf936c9",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "慎": {
+    "koreanHanja": "愼",
+    "reading": "삼갈 신",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2e6e97e956ea404d9f647d715180efbe",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "慕": {
+    "koreanHanja": "慕",
+    "reading": "그릴 모",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cb95603054bd4ee6b131fbacec8eae0a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "慢": {
     "koreanHanja": "慢",
@@ -3431,6 +3970,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "戸": {
+    "koreanHanja": "戶",
+    "reading": "지게 호",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0e5c3c2db7444ad7bdd36d81a3ebbd1e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "戻": {
     "koreanHanja": "戾",
     "reading": "어그러질 려",
@@ -3557,6 +4103,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "抱": {
+    "koreanHanja": "抱",
+    "reading": "안을 포",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/02a461e2983e4613839dd37291adfdf7",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "押": {
     "koreanHanja": "押",
     "reading": "누를 압, 단속할 갑",
@@ -3570,6 +4123,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5dd2f9891aea4058bf1cc7ed3cc9b17d",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "拉": {
+    "koreanHanja": "拉",
+    "reading": "끌 랍(납)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/7cf1d7991da8435083e60ecbf6bf2e0a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "拍": {
     "koreanHanja": "拍",
@@ -3591,6 +4151,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/676502144427471693c1ec021fad952a",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "拝": {
+    "koreanHanja": "拜",
+    "reading": "절 배",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/248845aa820d45489ec77f83743dd0ee",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "拠": {
     "koreanHanja": "據",
@@ -3641,12 +4208,40 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "挙": {
+    "koreanHanja": "擧",
+    "reading": "들 거",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/701f32fbd3bd49ee8a70165edc9c0fea",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "挟": {
+    "koreanHanja": "挾",
+    "reading": "낄 협",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9a0c038d57904e3f9a31e27ab7873f21",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "挫": {
+    "koreanHanja": "挫",
+    "reading": "꺾을 좌",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/8fedfe3c37b34a1eb839c27ebcef7be5",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "振": {
     "koreanHanja": "振",
     "reading": "떨칠 진",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/11489dd9b8bd43098a8942c270f17f42",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "捉": {
+    "koreanHanja": "捉",
+    "reading": "잡을 착",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/687f0c276a52443da1c08cc17ca433f6",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "捕": {
     "koreanHanja": "捕",
@@ -3668,6 +4263,27 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b4493be99e114218a57390ddf1f4ba3a",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "据": {
+    "koreanHanja": "据",
+    "reading": "의거할 거",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/57f4202c4c974dfeb61c4a8414dfe2ba",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "捲": {
+    "koreanHanja": "捲",
+    "reading": "거둘 권/말 권",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/65df97ff90044bf7af6916c2c9860aa0",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "捻": {
+    "koreanHanja": "捻",
+    "reading": "비틀 념(염)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4faacc2066334c2fac104b7f393ac2f4",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "掃": {
     "koreanHanja": "掃",
@@ -3710,6 +4326,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a11ca3e14f2d457d9b8e6fce7e6c0d41",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "控": {
+    "koreanHanja": "控",
+    "reading": "당길 공, 칠 강",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/911b6a4dcb2940f69e6dfc90668bdbfa",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "掲": {
     "koreanHanja": "揭",
@@ -3760,6 +4383,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "揮": {
+    "koreanHanja": "揮",
+    "reading": "휘두를 휘/표기 휘, 휘두를 혼",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c07a3558aa44480d8243d9344c60abdb",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "援": {
     "koreanHanja": "援",
     "reading": "도울 원",
@@ -3781,6 +4411,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "搾": {
+    "koreanHanja": "搾",
+    "reading": "짤 착",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/491620b5e7894a47a79b5075860e7410",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "摂": {
     "koreanHanja": "攝",
     "reading": "당길 섭,몰아 잡을 섭",
@@ -3794,6 +4431,27 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e45cc374a6284d24b706a38b17ac6703",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "撃": {
+    "koreanHanja": "擊",
+    "reading": "칠 격",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/55cb5857ea8240039143192e1e7bcc57",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "撒": {
+    "koreanHanja": "撒",
+    "reading": "뿌릴 살",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b2bc7ad0768a47c2b1a5d8c4420cde9c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "撫": {
+    "koreanHanja": "撫",
+    "reading": "어루만질 무",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e858888766cb48909553f78927e34a39",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "撮": {
     "koreanHanja": "撮",
@@ -3879,6 +4537,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "敏": {
+    "koreanHanja": "敏",
+    "reading": "민첩할 민",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/8b291ac9e4534e308b88427cb8662b70",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "救": {
     "koreanHanja": "救",
     "reading": "구원할 구",
@@ -3899,6 +4564,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5a5e5b05f9bb4cac8fddda0f9f0c8fed",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "敢": {
+    "koreanHanja": "敢",
+    "reading": "감히 감/구태여 감",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d6f8e823faf84fb9b3e593dab26d1a1a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "散": {
     "koreanHanja": "散",
@@ -3935,6 +4607,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "敷": {
+    "koreanHanja": "敷",
+    "reading": "펼 부",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/39454a6e08754de8b6876ed73da43370",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "數": {
     "koreanHanja": "數",
     "reading": "셀 수",
@@ -3949,12 +4628,40 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "斉": {
+    "koreanHanja": "齊",
+    "reading": "가지런할 제",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d3b50a9f661549c2ab0feaadbabfc5dd",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "斐": {
+    "koreanHanja": "斐",
+    "reading": "문채 날 비",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/7c3b91b5da044472ada2d9a7df67dfd5",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "料": {
     "koreanHanja": "料",
     "reading": "헤아릴 료(요)",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9c6c1feeced14b5ea6f9e6fe8338b994",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "斜": {
+    "koreanHanja": "斜",
+    "reading": "비낄 사, 골짜기 이름 야",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1de3f42f4d824e8fb64feedfa931de0a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "斬": {
+    "koreanHanja": "斬",
+    "reading": "벨 참",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2861e4138d684760b695eda7be9986d7",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "断": {
     "koreanHanja": "斷",
@@ -4004,6 +4711,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f97ad375a0c84b958d586600929f0d2a",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "旗": {
+    "koreanHanja": "旗",
+    "reading": "기 기",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/463cd414daba4a19b96c2d4fca2f3dae",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "日": {
     "koreanHanja": "日",
@@ -4067,6 +4781,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/6bd54b74ae2341658c21db290fd79075",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "昧": {
+    "koreanHanja": "昧",
+    "reading": "어두울 매",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/069fab06e750486ebf71ede54fcbb3b3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "昨": {
     "koreanHanja": "昨",
@@ -4159,12 +4880,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "暴": {
+    "koreanHanja": "暴",
+    "reading": "사나울 폭/쬘 폭, 사나울 포",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1499e6ac38d64285a306036ce7edf8a6",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "曇": {
     "koreanHanja": "曇",
     "reading": "흐릴 담",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a39f28612d0b40bb9de411d52b78fa1b",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "曖": {
+    "koreanHanja": "曖",
+    "reading": "희미할 애",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/060917dda07b476b9ba72dc2cddfb5d1",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "曜": {
     "koreanHanja": "曜",
@@ -4292,12 +5027,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "朴": {
+    "koreanHanja": "朴",
+    "reading": "성 박",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ed2bb988e9e84b019c79737756daab2a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "机": {
     "koreanHanja": "机",
     "reading": "책상 궤, 모탕 예",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0b85a8d866d74b9790c675423e128ea0",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "朽": {
+    "koreanHanja": "朽",
+    "reading": "썩을 후",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/334b77c001e54af1a461c57e8af7a589",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "材": {
     "koreanHanja": "材",
@@ -4312,6 +5061,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/95e51d3a42d141e2ba7f73b1ef1eda3c",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "杖": {
+    "koreanHanja": "杖",
+    "reading": "지팡이 장",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/889dbf2c9c2048b3b7abf5822e36dae3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "束": {
     "koreanHanja": "束",
@@ -4397,6 +5153,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "柄": {
+    "koreanHanja": "柄",
+    "reading": "자루 병",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1f29b72bb107428a8fbb67bf8a716d4a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "染": {
     "koreanHanja": "染",
     "reading": "물들 염",
@@ -4431,6 +5194,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ba0e59065c94485fa716ab1016fde0fd",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "株": {
+    "koreanHanja": "株",
+    "reading": "그루 주",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/fd264c0530b641d5933b184d4bdce271",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "根": {
     "koreanHanja": "根",
@@ -4474,6 +5244,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "棄": {
+    "koreanHanja": "棄",
+    "reading": "버릴 기",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1d7d275cca96478a9b46fd216fbaea3c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "棒": {
     "koreanHanja": "棒",
     "reading": "막대 봉",
@@ -4487,6 +5264,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b341cefe5d824ade94245b2e37977888",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "棟": {
+    "koreanHanja": "棟",
+    "reading": "마룻대 동",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4eba6d8d57334c0b916f72a1acaf6fec",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "森": {
     "koreanHanja": "森",
@@ -4536,6 +5320,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d2fc2be7d7544d2ebee0deaf22c20a58",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "槌": {
+    "koreanHanja": "槌",
+    "reading": "망치 퇴, 망치 추",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5157a30f2a0d4c4fb417a3b0189ca22e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "様": {
     "koreanHanja": "樣",
@@ -4621,6 +5412,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "欺": {
+    "koreanHanja": "欺",
+    "reading": "속일 기",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2bea63d9c0e04989a55f61eed3e96839",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "歌": {
     "koreanHanja": "歌",
     "reading": "노래 가",
@@ -4677,6 +5475,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "歪": {
+    "koreanHanja": "歪",
+    "reading": "기울 왜, 기울 외",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/fe4f9c5a645b4c80ac0ccbfc4f5eb711",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "歯": {
     "koreanHanja": "齒",
     "reading": "이 치",
@@ -4711,6 +5516,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ab7c9cf0c06641c095cfda6cd4b061ab",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "殊": {
+    "koreanHanja": "殊",
+    "reading": "다를 수",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/58038ab09b6144a09c76dbb4b2aa7fe1",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "残": {
     "koreanHanja": "殘",
@@ -4901,6 +5713,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "沿": {
+    "koreanHanja": "沿",
+    "reading": "물 따라갈 연/따를 연",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4a282b1ceb464e51b78b99829877e6e9",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "況": {
     "koreanHanja": "況",
     "reading": "상황 황",
@@ -4978,6 +5797,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "洒": {
+    "koreanHanja": "灑",
+    "reading": "뿌릴 쇄,씻을 세",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c5d9905590c648b1a35de1f06f0b55ad",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "洗": {
     "koreanHanja": "洗",
     "reading": "씻을 세",
@@ -4991,6 +5817,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/47c73e80b92d4a24b53b0aaf93327891",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "洩": {
+    "koreanHanja": "洩",
+    "reading": "샐 설, 퍼질 예",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/8c1329b494e84ca29726aa9cfe482154",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "活": {
     "koreanHanja": "活",
@@ -5055,6 +5888,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "涯": {
+    "koreanHanja": "涯",
+    "reading": "물가 애",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/32c23e30986c43bf9602853f94b9a348",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "液": {
     "koreanHanja": "液",
     "reading": "진 액, 담글 석",
@@ -5069,6 +5909,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "淡": {
+    "koreanHanja": "淡",
+    "reading": "맑을 담",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f58a0934b4c54fb3bcf8f97990276df0",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "深": {
     "koreanHanja": "深",
     "reading": "깊을 심",
@@ -5082,6 +5929,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/78e6811530d4414682d97a9a7772ca81",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "添": {
+    "koreanHanja": "添",
+    "reading": "더할 첨",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5abaf536939b4e56a07a6218df52972b",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "清": {
     "koreanHanja": "淸",
@@ -5104,6 +5958,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "渉": {
+    "koreanHanja": "涉",
+    "reading": "건널 섭",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0a2c23a626914ffeac82919326add97c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "渋": {
     "koreanHanja": "澁",
     "reading": "떫을 삽",
@@ -5124,6 +5985,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/58ac40d88dfe49828f17102ce55d8a5a",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "渦": {
+    "koreanHanja": "渦",
+    "reading": "소용돌이 와",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c338afa63d76436cbf4669fe84b6c902",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "温": {
     "koreanHanja": "溫",
@@ -5152,6 +6020,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/36f7ab36e247468c82820f097d587e34",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "湧": {
+    "koreanHanja": "湧",
+    "reading": "끓어오를 용",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/63acbd0ae8734fb9a1f5f38edffe66ec",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "湯": {
     "koreanHanja": "湯",
@@ -5209,6 +6084,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "滅": {
+    "koreanHanja": "滅",
+    "reading": "꺼질 멸/멸할 멸",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/063e3c6d299448a480f9ba6bf5c810f3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "滑": {
     "koreanHanja": "滑",
     "reading": "미끄러울 활, 익살스러울 골",
@@ -5223,6 +6105,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "滴": {
+    "koreanHanja": "滴",
+    "reading": "물방울 적",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/752ab7b2ef3e45efb25c4542395fbe38",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "滿": {
     "koreanHanja": "滿",
     "reading": "찰 만",
@@ -5236,6 +6125,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/183580de60a44654bcd57c0d92c8f77c",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "漏": {
+    "koreanHanja": "漏",
+    "reading": "샐 루(누)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/92230b096ac440cdac1bb89e8c949c5c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "演": {
     "koreanHanja": "演",
@@ -5258,12 +6154,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "漱": {
+    "koreanHanja": "漱",
+    "reading": "양치질할 수",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d9c2478afa734251ad89ff261925a3e2",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "潔": {
     "koreanHanja": "潔",
     "reading": "깨끗할 결",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/296226de67dd4c4f819d102470ee3c7f",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "潟": {
+    "koreanHanja": "潟",
+    "reading": "개펄 석",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/6965c70b650e4600b9a098efa1841082",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "潮": {
     "koreanHanja": "潮",
@@ -5272,12 +6182,33 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "潰": {
+    "koreanHanja": "潰",
+    "reading": "무너질 궤",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4dd3bca11ae54018bb0442cb47922a4e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "澄": {
+    "koreanHanja": "澄",
+    "reading": "맑을 징, 맑고 흐림이 나뉠 등",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/edbb54e620f94ec18dd53ba128756e2b",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "激": {
     "koreanHanja": "激",
     "reading": "격할 격",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2253600bb4724e00bb51ecf771311c0b",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "濁": {
+    "koreanHanja": "濁",
+    "reading": "흐릴 탁",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d98cd38f65604ba6b491659e237745bf",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "濃": {
     "koreanHanja": "濃",
@@ -5328,6 +6259,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "炊": {
+    "koreanHanja": "炊",
+    "reading": "불 땔 취",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/36e218db988a41f2b172da12fae626e7",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "炎": {
+    "koreanHanja": "炎",
+    "reading": "불꽃 염, 아름다울 담",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bf42f173d1654e7dacde3b11e2f3883f",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "点": {
     "koreanHanja": "点",
     "reading": "점 점, 시들 다",
@@ -5341,6 +6286,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/14ddade784a74581bf1e0ce2fd431d51",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "烈": {
+    "koreanHanja": "烈",
+    "reading": "매울 렬(열)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/076f1f5e642b420eb1f11e8619a9e8b1",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "無": {
     "koreanHanja": "無",
@@ -5376,6 +6328,34 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0bb8731eb21348efb59092a24e6f2937",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "煩": {
+    "koreanHanja": "煩",
+    "reading": "번거로울 번",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/eff7406916bd4a22b07353604bdb8f2d",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "煮": {
+    "koreanHanja": "煮",
+    "reading": "삶을 자",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/949cf0f2c2d04627a535419058cb1b55",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "煽": {
+    "koreanHanja": "煽",
+    "reading": "부채질할 선",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/521703e8b50947fab4265ee8aa1e90b8",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "熟": {
+    "koreanHanja": "熟",
+    "reading": "익을 숙",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b4ea3a7dc9294a77b4f8f90319ee156e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "熱": {
     "koreanHanja": "熱",
@@ -5482,6 +6462,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "狂": {
+    "koreanHanja": "狂",
+    "reading": "미칠 광",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/55b4a379e39b4a558efd1179739b97e2",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "独": {
     "koreanHanja": "獨",
     "reading": "홀로 독",
@@ -5496,6 +6483,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "猛": {
+    "koreanHanja": "猛",
+    "reading": "사나울 맹",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/25daade1142f46fd8f74ed77cb9eed15",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "猫": {
     "koreanHanja": "猫",
     "reading": "고양이 묘",
@@ -5503,12 +6497,33 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "献": {
+    "koreanHanja": "獻",
+    "reading": "바칠 헌",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e83c48ed82c342b18370488bc2241a84",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "猿": {
+    "koreanHanja": "猿",
+    "reading": "원숭이 원",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/7ff7780629f74063ae3d7e182b599ebb",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "獄": {
     "koreanHanja": "獄",
     "reading": "옥 옥",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a06be2fe27414912a92a29bed782dae7",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "獣": {
+    "koreanHanja": "獸",
+    "reading": "짐승 수",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5e32969a16ae44db84112c86db06c29a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "獨": {
     "koreanHanja": "獨",
@@ -5602,6 +6617,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "璧": {
+    "koreanHanja": "璧",
+    "reading": "구슬 벽",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d5dcd370bf014a25bbb24ebe8f531a85",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "環": {
     "koreanHanja": "環",
     "reading": "고리 환",
@@ -5650,6 +6672,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f96bc4f35c0945cabdfd23bb5a6ccc20",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "甲": {
+    "koreanHanja": "甲",
+    "reading": "갑옷 갑, 친압할 압",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a6790ad9c7b54243bd12854de91245f7",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "申": {
     "koreanHanja": "申",
@@ -5728,6 +6757,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "疎": {
+    "koreanHanja": "疎",
+    "reading": "성길 소",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e9c093f0de824bcdb717edcadd68d754",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "疑": {
     "koreanHanja": "疑",
     "reading": "의심할 의, 안정할 응",
@@ -5777,6 +6813,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "痴": {
+    "koreanHanja": "痴",
+    "reading": "어리석을 치",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bcaf3512e7b24d35b97b16e34c4036ad",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "痺": {
+    "koreanHanja": "痺",
+    "reading": "저릴 비/암메추라기 비",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9c1a038179d74fcb8252b4a4601859ad",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "療": {
     "koreanHanja": "療",
     "reading": "병 고칠 료(요), 병 삭",
@@ -5790,6 +6840,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c2173e1d5e4a44b6a575ece05e1b45f6",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "癪": {
+    "koreanHanja": "癪",
+    "reading": "성낼 적",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/6467772a0c974a8d9f47fbb382835b8b",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "発": {
     "koreanHanja": "發",
@@ -5818,6 +6875,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1ad079c4fe524c3e991ea957b682fc4e",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "百": {
+    "koreanHanja": "百",
+    "reading": "일백 백, 힘쓸 맥",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d0b00a68947042179ad6e11b097d6bfd",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "的": {
     "koreanHanja": "的",
@@ -5875,6 +6939,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "盤": {
+    "koreanHanja": "盤",
+    "reading": "소반 반",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bec18ce3d1a848409dac649c8c12aa22",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "目": {
     "koreanHanja": "目",
     "reading": "눈 목",
@@ -5895,6 +6966,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a96e6d44b1cf4e1fad67f2ca3bcda6b1",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "盾": {
+    "koreanHanja": "盾",
+    "reading": "방패 순, 사람 이름 돈",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d26fa592ccb94255920769c5773e8a4b",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "省": {
     "koreanHanja": "省",
@@ -5958,6 +7036,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/8c111d722b284ab2a2a5a5c3ed1ecb90",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "矢": {
+    "koreanHanja": "矢",
+    "reading": "화살 시",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9b9a9b6204a14847ad3ea79bb5f93017",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "知": {
     "koreanHanja": "知",
@@ -6028,6 +7113,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/14b2225d4b104caf8413ad27d6625b4d",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "磨": {
+    "koreanHanja": "磨",
+    "reading": "갈 마",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a6f1b700b92d4cfe9c08a10c27310736",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "礁": {
     "koreanHanja": "礁",
@@ -6231,6 +7323,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b5cf10f8358a45389d11e62c54a31444",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "稿": {
+    "koreanHanja": "稿",
+    "reading": "볏짚 고/원고 고",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/72c14f87760f49bb885e59c64ebfd036",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "積": {
     "koreanHanja": "積",
@@ -6463,12 +7562,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "粋": {
+    "koreanHanja": "粹",
+    "reading": "순수할 수",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a671b342dc1d42f38873a68911a2f40c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "粗": {
     "koreanHanja": "粗",
     "reading": "거칠 조",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/79160662cf4343a4a4170d3687fe28f8",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "粟": {
+    "koreanHanja": "粟",
+    "reading": "조 속",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/eea9d8d46e86459c8d3b4a44bc3f273f",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "粧": {
     "koreanHanja": "粧",
@@ -6526,6 +7639,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "紋": {
+    "koreanHanja": "紋",
+    "reading": "무늬 문",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/6d06f4fa02f74be09274c8f4a5704913",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "納": {
     "koreanHanja": "納",
     "reading": "들일 납",
@@ -6553,6 +7673,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/00fb608d2c434daba532464a395eb67a",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "紛": {
+    "koreanHanja": "紛",
+    "reading": "어지러울 분",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/47a89806143b45fe9d8a03137df341df",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "素": {
     "koreanHanja": "素",
@@ -6602,6 +7729,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0653a63f6b504157ab17def0ea041460",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "絞": {
+    "koreanHanja": "絞",
+    "reading": "목맬 교, 초록빛 효",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/3b7e2e174b834cb2a56f3f3f0f1a80b4",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "絡": {
     "koreanHanja": "絡",
@@ -6687,6 +7821,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "綴": {
+    "koreanHanja": "綴",
+    "reading": "엮을 철",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ba189e9078e14b6ea9aa7ec988a7e2d4",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "綿": {
     "koreanHanja": "綿",
     "reading": "솜 면",
@@ -6757,6 +7898,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "縞": {
+    "koreanHanja": "縞",
+    "reading": "명주 호",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/30cc566bd5c9422ea06e9157d9b9737d",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "縫": {
     "koreanHanja": "縫",
     "reading": "꿰맬 봉",
@@ -6777,6 +7925,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cff9bf05e19b451197fcb09a006006b4",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "繁": {
+    "koreanHanja": "繁",
+    "reading": "번성할 번, 뱃대끈 반, 성 파",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/567507e5fa0a40b8a179d34d0d2d151b",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "織": {
     "koreanHanja": "織",
@@ -6883,6 +8038,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "耽": {
+    "koreanHanja": "耽",
+    "reading": "즐길 탐",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4be975a8e2e641c3ad2d1f496d8afa28",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "聖": {
     "koreanHanja": "聖",
     "reading": "성인 성",
@@ -6925,6 +8087,27 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "肌": {
+    "koreanHanja": "肌",
+    "reading": "살 기",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c2c8c60553f34bc2a195c0d48b661017",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "肘": {
+    "koreanHanja": "肘",
+    "reading": "팔꿈치 주",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a42beb9ee956472aa68a75b12bff1d98",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "肝": {
+    "koreanHanja": "肝",
+    "reading": "간 간",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/48dc705e4ca04608ba70445200b41fda",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "股": {
     "koreanHanja": "股",
     "reading": "넓적다리 고",
@@ -6960,6 +8143,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "胆": {
+    "koreanHanja": "膽",
+    "reading": "쓸개 담",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/671bba51352c49a4b1dcd85e37c6443c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "背": {
     "koreanHanja": "背",
     "reading": "등 배",
@@ -6980,6 +8170,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bb3d3065614f448d86a1300fc8337f64",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "胴": {
+    "koreanHanja": "胴",
+    "reading": "큰창자 동/몸통 동",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e2157bf7a54d4726b11db8fe12263037",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "胸": {
     "koreanHanja": "胸",
@@ -7002,6 +8199,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "脅": {
+    "koreanHanja": "脅",
+    "reading": "위협할 협/겨드랑이 협",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/39ad043012a14b599b3bb4044e2bfa21",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "脚": {
+    "koreanHanja": "脚",
+    "reading": "다리 각",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/6381807316624ab18dc2f75220f8197a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "脫": {
     "koreanHanja": "脫",
     "reading": "벗을 탈",
@@ -7015,6 +8226,20 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cfc0f5214e3e455a874bc60116aa286c",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "脳": {
+    "koreanHanja": "腦",
+    "reading": "머리 뇌,뇌 뇌",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5da00b6999ce4500af9985f1b7990ab3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "腐": {
+    "koreanHanja": "腐",
+    "reading": "썩을 부",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f563c325e6ba448190517bee6f678cb2",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "腕": {
     "koreanHanja": "腕",
@@ -7044,12 +8269,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "膨": {
+    "koreanHanja": "膨",
+    "reading": "불을 팽",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/529294dd00074063bc39c9e8095ce4fc",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "臣": {
     "koreanHanja": "臣",
     "reading": "신하 신",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ed203f6331154fb3bafc8e9b8363b7e8",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "臨": {
+    "koreanHanja": "臨",
+    "reading": "임할 림(임)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2ce792fb758b4d058476bde081a9fbdb",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "自": {
     "koreanHanja": "自",
@@ -7085,6 +8324,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4f84c4d3d6f34a6781673a7d2f41fdad",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "舌": {
+    "koreanHanja": "舌",
+    "reading": "혀 설",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9f1b148fe0ab44efbbad5c9302a9dea3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "舍": {
     "koreanHanja": "舍",
@@ -7205,12 +8451,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "荒": {
+    "koreanHanja": "荒",
+    "reading": "거칠 황",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/51da2cbc16b2474a869861f7f049ff21",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "荷": {
     "koreanHanja": "荷",
     "reading": "멜 하",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/59b46c07b24b4861b012a4ab6155361c",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "莫": {
+    "koreanHanja": "莫",
+    "reading": "없을 막, 저물 모, 덮을 멱",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/8ff160bc014344bb998410e1b0f8d41d",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "菓": {
     "koreanHanja": "菓",
@@ -7246,6 +8506,20 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/6f753675cebe487f97017f1ac286bd18",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "著": {
+    "koreanHanja": "著",
+    "reading": "나타날 저, 입을 착",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/52f10d60860d459e8620e6a1a6bd233e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "蔓": {
+    "koreanHanja": "蔓",
+    "reading": "덩굴 만",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/451a496cf1624d8aab0cfdb26cf6633c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "蔵": {
     "koreanHanja": "藏",
@@ -7310,6 +8584,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "蛇": {
+    "koreanHanja": "蛇",
+    "reading": "긴 뱀 사, 구불구불 갈 이",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c73de3b844e04efb8ebe465aea5551a0",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "蛙": {
+    "koreanHanja": "蛙",
+    "reading": "개구리 와",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a950e766026244a5a12373a1ebc41b01",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "蜂": {
     "koreanHanja": "蜂",
     "reading": "벌 봉",
@@ -7323,6 +8611,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/10a7ebf066b14061802bd6d93b8f5466",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "融": {
+    "koreanHanja": "融",
+    "reading": "녹을 융",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b6931272e73b416fa09ea6d0af3ef4d3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "血": {
     "koreanHanja": "血",
@@ -7352,6 +8647,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "衝": {
+    "koreanHanja": "衝",
+    "reading": "찌를 충",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1838c54e40e547fcb2e277ffbbd44971",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "衣": {
     "koreanHanja": "衣",
     "reading": "옷 의",
@@ -7366,12 +8668,33 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "衰": {
+    "koreanHanja": "衰",
+    "reading": "쇠할 쇠, 상옷 최, 도롱이 사",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1cedbbdcc9934ac8a2a970c86d245756",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "袈": {
+    "koreanHanja": "袈",
+    "reading": "가사 가",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e13de9cd6f1a491bb580b37002bdce9b",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "袋": {
     "koreanHanja": "袋",
     "reading": "자루 대",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/66d06c7eb2174e79b4eddf4e8c0eb8a9",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "被": {
+    "koreanHanja": "被",
+    "reading": "입을 피",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/59f3e3dea15a4918b3e3b817645cffa3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "裁": {
     "koreanHanja": "裁",
@@ -7408,6 +8731,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "裟": {
+    "koreanHanja": "裟",
+    "reading": "가사 사",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f396893c943843348e86dd46779baad1",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "裸": {
+    "koreanHanja": "裸",
+    "reading": "벗을 라(나)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f8d8656c0a2a47f1bd3bf73699791ef8",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "製": {
     "koreanHanja": "製",
     "reading": "지을 제",
@@ -7443,6 +8780,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "覆": {
+    "koreanHanja": "覆",
+    "reading": "다시 복, 덮을 부",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9361be9ef2684f38a65b92aa26385e4a",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "見": {
     "koreanHanja": "見",
     "reading": "볼 견, 뵈올 현",
@@ -7463,6 +8807,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/565bb620fdd141e5b236ddecf91b4549",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "覗": {
+    "koreanHanja": "覗",
+    "reading": "엿볼 사",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2c4becfd979f47e5bcfb3713d094c042",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "覚": {
     "koreanHanja": "覺",
@@ -7590,6 +8941,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "訴": {
+    "koreanHanja": "訴",
+    "reading": "호소할 소",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/add87047f22940bfab7fe658283d1f4c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "診": {
     "koreanHanja": "診",
     "reading": "진찰할 진",
@@ -7632,6 +8990,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "詮": {
+    "koreanHanja": "詮",
+    "reading": "설명할 전",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a360a10445f5498090fc239d13c8343d",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "詰": {
     "koreanHanja": "詰",
     "reading": "물을 힐/꾸짖을 힐",
@@ -7652,6 +9017,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/76e283f6245a4ca7b28ccec86ceeb5f2",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "誇": {
+    "koreanHanja": "誇",
+    "reading": "자랑할 과",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/46f2f46bc87d489e9fe9fa684f99c903",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "誌": {
     "koreanHanja": "誌",
@@ -7694,6 +9066,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ed764b145ba74dadba67697987f5c05d",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "誤": {
+    "koreanHanja": "誤",
+    "reading": "그르칠 오",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bd29d6ae8c134c45b4ed09362d6a50cc",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "說": {
     "koreanHanja": "說",
@@ -7765,12 +9144,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "諮": {
+    "koreanHanja": "諮",
+    "reading": "물을 자",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/fac9b0d125774fc683aaf3e2d8c1da55",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "謀": {
     "koreanHanja": "謀",
     "reading": "꾀 모",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9c73f6b3a05c4a18b8563f8244b9c19e",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "謙": {
+    "koreanHanja": "謙",
+    "reading": "겸손할 겸, 혐의 혐",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/3ec3105ae58741e4a07c9e417079a9f6",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "講": {
     "koreanHanja": "講",
@@ -7835,6 +9228,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "谷": {
+    "koreanHanja": "谷",
+    "reading": "골 곡/곡식 곡, 나라 이름 욕, 벼슬 이름 록",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e261c29eda12487a9e93718ce1296db2",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "豆": {
     "koreanHanja": "豆",
     "reading": "콩 두",
@@ -7890,6 +9290,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a469ba95d98945b2a0576a7b812c9bf9",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "貢": {
+    "koreanHanja": "貢",
+    "reading": "바칠 공",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/35d8e7daf84d48de8c6afc20f6d95154",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "貧": {
     "koreanHanja": "貧",
@@ -7961,6 +9368,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "貼": {
+    "koreanHanja": "貼",
+    "reading": "붙일 첩",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/746312c903174eb98bd2774c65b192cc",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "貿": {
     "koreanHanja": "貿",
     "reading": "무역할 무",
@@ -8003,12 +9417,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "賢": {
+    "koreanHanja": "賢",
+    "reading": "어질 현",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cba6818900564c248d50071116ddc8da",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "質": {
     "koreanHanja": "質",
     "reading": "바탕 질, 폐백 지",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a813f51abc97469784b0d0c711e64c1c",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "賭": {
+    "koreanHanja": "賭",
+    "reading": "내기 도",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4fc26b74748840fb8f64aaf70e6d3d55",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "贈": {
     "koreanHanja": "贈",
@@ -8030,6 +9458,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9f9754616da34e0bbc4559e578617ced",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "赴": {
+    "koreanHanja": "赴",
+    "reading": "다다를 부/갈 부",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/e2016d46ee6b46b7a0d81c860c06c1de",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "起": {
     "koreanHanja": "起",
@@ -8255,6 +9690,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "迫": {
+    "koreanHanja": "迫",
+    "reading": "핍박할 박",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bc2c9286c09b49e3bf92c581efb2ff2d",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "迭": {
+    "koreanHanja": "迭",
+    "reading": "번갈아들 질, 범할 일",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cf93a1a3852346dd80a0876b6c304406",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "述": {
     "koreanHanja": "述",
     "reading": "펼 술",
@@ -8303,6 +9752,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5038e7dc78714b2e935f8ec9d7c63f30",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "透": {
+    "koreanHanja": "透",
+    "reading": "사무칠 투",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/068d853d2cbe4db085a2612f60cc52d2",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "途": {
     "koreanHanja": "途",
@@ -8360,12 +9816,33 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "逸": {
+    "koreanHanja": "逸",
+    "reading": "편안할 일",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4e14a36e163d4ecdab1e6800ebb9571e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "遂": {
+    "koreanHanja": "遂",
+    "reading": "드디어 수",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/40350932372a46718951235364229bfa",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "遅": {
     "koreanHanja": "遲",
     "reading": "늦을 지,더딜 지",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/dc1cb3df5ee94419b93d869360946d3d",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "遇": {
+    "koreanHanja": "遇",
+    "reading": "만날 우",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2ef21e28d1b5425b92735086bc0c49ba",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "遊": {
     "koreanHanja": "遊",
@@ -8437,6 +9914,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "遭": {
+    "koreanHanja": "遭",
+    "reading": "만날 조",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bdec8600e22a4383831207f7612f3b72",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "遮": {
+    "koreanHanja": "遮",
+    "reading": "가릴 차, 이 저",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/b0734223080947f3b19cf576131bf4b3",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "遲": {
     "koreanHanja": "遲",
     "reading": "늦을 지,더딜 지",
@@ -8450,6 +9941,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/82004117bcaf47d897623083ba892d7f",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "遺": {
+    "koreanHanja": "遺",
+    "reading": "남길 유",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/57782b297c9240188ed8319f1056fdfe",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "避": {
     "koreanHanja": "避",
@@ -8521,12 +10019,40 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "酬": {
+    "koreanHanja": "酬",
+    "reading": "갚을 수",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ceaa8856ce7242fbacda35358058e317",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "酷": {
+    "koreanHanja": "酷",
+    "reading": "심할 혹",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/19787d638e1a495789eafad377f9d108",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "酸": {
+    "koreanHanja": "酸",
+    "reading": "실 산",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c7a35234fd214f1c96ec3861c5ec5429",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "醫": {
     "koreanHanja": "醫",
     "reading": "의원 의",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0f4d10181bbe4937917c47e6949ed145",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "里": {
+    "koreanHanja": "里",
+    "reading": "마을 리(이)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/c88d072586ea44218b09adfe43c2fecb",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "重": {
     "koreanHanja": "重",
@@ -8556,6 +10082,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "釘": {
+    "koreanHanja": "釘",
+    "reading": "못 정",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2bb601aa90fb4125b34f0ab100966777",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "針": {
     "koreanHanja": "針",
     "reading": "바늘 침",
@@ -8569,6 +10102,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/309d9ad58c50494db3d508413ea61b1f",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "鈍": {
+    "koreanHanja": "鈍",
+    "reading": "둔할 둔",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/8e93de4ac85e44abaecce2a714f07016",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "鉄": {
     "koreanHanja": "鐵",
@@ -8584,6 +10124,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "鉢": {
+    "koreanHanja": "鉢",
+    "reading": "바리때 발",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/99ae22df33fa4da9bc1589d9bfe50321",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "銀": {
     "koreanHanja": "銀",
     "reading": "은 은",
@@ -8597,6 +10144,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/7daf50a3bc1d4beb9c2e43ad389806cb",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "銭": {
+    "koreanHanja": "錢",
+    "reading": "돈 전",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/96c44fe6eff94ea5b4b8c57fd3ad9205",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "鋭": {
     "koreanHanja": "銳",
@@ -8626,12 +10180,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "鍛": {
+    "koreanHanja": "鍛",
+    "reading": "쇠 불릴 단",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/6a98eb89d695416b9f06b746096b836c",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "鍵": {
     "koreanHanja": "鍵",
     "reading": "열쇠 건/자물쇠 건",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/370c6a44fa024f3e99a61a2713a9d51d",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "鎖": {
+    "koreanHanja": "鎖",
+    "reading": "쇠사슬 쇄",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/6090b134bb82404aa9d996ca982350d6",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "鏡": {
     "koreanHanja": "鏡",
@@ -8689,6 +10257,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "闇": {
+    "koreanHanja": "闇",
+    "reading": "숨을 암, 큰물 질 음",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f52b44e73e61492999247195b09f56a8",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "闘": {
     "koreanHanja": "鬪",
     "reading": "싸울 투",
@@ -8738,6 +10313,20 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "陥": {
+    "koreanHanja": "陷",
+    "reading": "빠질 함",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/76c372f2b6ec4cf4b2439bfe9e6f5d52",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "陰": {
+    "koreanHanja": "陰",
+    "reading": "응달 음",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/79095f4d67d04100a3f0f6c85a781ce6",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "険": {
     "koreanHanja": "險",
     "reading": "험할 험",
@@ -8758,6 +10347,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/7740f58e43a44b528c23019bbfcd5505",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "階": {
+    "koreanHanja": "階",
+    "reading": "섬돌 계",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/36e8da1d9ccc4ac59667f9a6ad41d9cc",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "隔": {
     "koreanHanja": "隔",
@@ -8793,6 +10389,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5f358370ccde46d5808b5111460d57ed",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "雀": {
+    "koreanHanja": "雀",
+    "reading": "참새 작",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f8a02667a7fb49d086c61e051a739080",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "雄": {
     "koreanHanja": "雄",
@@ -8885,12 +10488,26 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "霜": {
+    "koreanHanja": "霜",
+    "reading": "서리 상",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/81ff486973d5422297b7c208fdc4eb68",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "霧": {
     "koreanHanja": "霧",
     "reading": "안개 무",
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4ae5268e516e46adab9027c6549c19ad",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "露": {
+    "koreanHanja": "露",
+    "reading": "이슬 로(노)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/76bc6f0acf184c21934e172c40d53fb4",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "青": {
     "koreanHanja": "靑",
@@ -8948,6 +10565,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "頂": {
+    "koreanHanja": "頂",
+    "reading": "정수리 정",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/91ceff9963434c399f0bd423de5a4423",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "頃": {
     "koreanHanja": "頃",
     "reading": "이랑 경/잠깐 경, 반걸음 규",
@@ -8990,6 +10614,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "頻": {
+    "koreanHanja": "頻",
+    "reading": "자주 빈",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/668239bde6344f4e9bf0adea396ca62e",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "頼": {
     "koreanHanja": "賴",
     "reading": "의지할 뢰",
@@ -9010,6 +10641,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d74b1ec7e10341efb2ef4a63ac1200d9",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "顎": {
+    "koreanHanja": "顎",
+    "reading": "턱 악/엄할 악",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/bc257b2b24804736a1de0f6865e94ca7",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "顔": {
     "koreanHanja": "顔",
@@ -9088,6 +10726,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "餅": {
+    "koreanHanja": "餠",
+    "reading": "떡 병",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/385d40216fe64c6babef11be91ea54c7",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "養": {
     "koreanHanja": "養",
     "reading": "기를 양",
@@ -9122,6 +10767,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cb5b3252900442a4b93562d0b57f3dd5",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "馳": {
+    "koreanHanja": "馳",
+    "reading": "달릴 치",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/7f9b14f4272d4ddf9eaf2fef5fdad718",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "駄": {
     "koreanHanja": "馱",
@@ -9214,6 +10866,27 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "鬼": {
+    "koreanHanja": "鬼",
+    "reading": "귀신 귀",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/4df4eee9af91411b94158dd405a0ec5b",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "魂": {
+    "koreanHanja": "魂",
+    "reading": "넋 혼",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/31729bdce0c64207b65068ffbca14832",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
+  "魅": {
+    "koreanHanja": "魅",
+    "reading": "매혹할 매",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/3c94735a204e46f8b331edc0e595c227",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
+  },
   "魚": {
     "koreanHanja": "魚",
     "reading": "고기 어/물고기 어",
@@ -9248,6 +10921,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/40a30f8a88c848819f61f724ed72bdbc",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "麻": {
+    "koreanHanja": "麻",
+    "reading": "삼 마",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/9d195bbd9d7f4fe6a5519c948ac6bcc1",
+    "status": "verified",
+    "checkedAt": "2026-11-29"
   },
   "黄": {
     "koreanHanja": "黃",

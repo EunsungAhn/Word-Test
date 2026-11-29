@@ -1,0 +1,494 @@
+{
+  "checkedAt": "2026-11-29",
+  "category": "jpt1000_vol1",
+  "wordRows": 2500,
+  "checkedCharacters": 259,
+  "addedCount": 240,
+  "addedCharacters": [
+    "七",
+    "三",
+    "五",
+    "仇",
+    "仏",
+    "伴",
+    "侮",
+    "倣",
+    "偏",
+    "兆",
+    "党",
+    "八",
+    "兼",
+    "円",
+    "冒",
+    "刀",
+    "剃",
+    "剰",
+    "創",
+    "匂",
+    "匠",
+    "千",
+    "卑",
+    "即",
+    "却",
+    "双",
+    "叫",
+    "吊",
+    "呂",
+    "呆",
+    "呑",
+    "唆",
+    "唾",
+    "喧",
+    "噴",
+    "垢",
+    "執",
+    "堅",
+    "塊",
+    "塞",
+    "塵",
+    "墓",
+    "如",
+    "妨",
+    "妬",
+    "宗",
+    "宛",
+    "審",
+    "寸",
+    "寿",
+    "尊",
+    "尖",
+    "尻",
+    "尽",
+    "尾",
+    "層",
+    "峰",
+    "崩",
+    "嶺",
+    "巡",
+    "巻",
+    "幅",
+    "幻",
+    "廃",
+    "彩",
+    "彫",
+    "徐",
+    "徳",
+    "忠",
+    "怯",
+    "恨",
+    "恩",
+    "惨",
+    "愉",
+    "愚",
+    "慎",
+    "慕",
+    "戸",
+    "抱",
+    "拉",
+    "拝",
+    "挙",
+    "挟",
+    "挫",
+    "捉",
+    "据",
+    "捲",
+    "捻",
+    "控",
+    "揮",
+    "搾",
+    "撃",
+    "撒",
+    "撫",
+    "敏",
+    "敢",
+    "敷",
+    "斉",
+    "斐",
+    "斜",
+    "斬",
+    "旗",
+    "昧",
+    "暴",
+    "曖",
+    "朴",
+    "朽",
+    "杖",
+    "柄",
+    "株",
+    "棄",
+    "棟",
+    "槌",
+    "欺",
+    "歪",
+    "殊",
+    "沿",
+    "洒",
+    "洩",
+    "涯",
+    "淡",
+    "添",
+    "渉",
+    "渦",
+    "湧",
+    "滅",
+    "滴",
+    "漏",
+    "漱",
+    "潟",
+    "潰",
+    "澄",
+    "濁",
+    "炊",
+    "炎",
+    "烈",
+    "煩",
+    "煮",
+    "煽",
+    "熟",
+    "狂",
+    "猛",
+    "献",
+    "猿",
+    "獣",
+    "璧",
+    "甲",
+    "疎",
+    "痴",
+    "痺",
+    "癪",
+    "百",
+    "盤",
+    "盾",
+    "矢",
+    "磨",
+    "稿",
+    "粋",
+    "粟",
+    "紋",
+    "紛",
+    "絞",
+    "綴",
+    "縞",
+    "繁",
+    "耽",
+    "肌",
+    "肘",
+    "肝",
+    "胆",
+    "胴",
+    "脅",
+    "脚",
+    "脳",
+    "腐",
+    "膨",
+    "臨",
+    "舌",
+    "荒",
+    "莫",
+    "著",
+    "蔓",
+    "蛇",
+    "蛙",
+    "融",
+    "衝",
+    "衰",
+    "袈",
+    "被",
+    "裟",
+    "裸",
+    "覆",
+    "覗",
+    "訴",
+    "詮",
+    "誇",
+    "誤",
+    "諮",
+    "謙",
+    "谷",
+    "貢",
+    "貼",
+    "賢",
+    "賭",
+    "赴",
+    "迫",
+    "迭",
+    "透",
+    "逸",
+    "遂",
+    "遇",
+    "遭",
+    "遮",
+    "遺",
+    "酬",
+    "酷",
+    "酸",
+    "里",
+    "釘",
+    "鈍",
+    "鉢",
+    "銭",
+    "鍛",
+    "鎖",
+    "闇",
+    "陥",
+    "陰",
+    "階",
+    "雀",
+    "霜",
+    "露",
+    "頂",
+    "頻",
+    "顎",
+    "餅",
+    "馳",
+    "鬼",
+    "魂",
+    "魅",
+    "麻"
+  ],
+  "unresolved": [
+    {
+      "character": "働",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%83%8D",
+      "occurrences": [
+        {
+          "file": "p57.txt",
+          "line": 15,
+          "word": "働く"
+        }
+      ]
+    },
+    {
+      "character": "兜",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%85%9C",
+      "occurrences": [
+        {
+          "file": "p317.txt",
+          "line": 22,
+          "word": "兜を脱ぐ"
+        }
+      ]
+    },
+    {
+      "character": "冴",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%86%B4",
+      "occurrences": [
+        {
+          "file": "p295.txt",
+          "line": 10,
+          "word": "冴える"
+        }
+      ]
+    },
+    {
+      "character": "剥",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%89%A5",
+      "occurrences": [
+        {
+          "file": "p281.txt",
+          "line": 12,
+          "word": "剥く"
+        }
+      ]
+    },
+    {
+      "character": "匙",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%8C%99",
+      "occurrences": [
+        {
+          "file": "p323.txt",
+          "line": 2,
+          "word": "匙を投げる"
+        }
+      ]
+    },
+    {
+      "character": "咎",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%92%8E",
+      "occurrences": [
+        {
+          "file": "p295.txt",
+          "line": 16,
+          "word": "咎める"
+        }
+      ]
+    },
+    {
+      "character": "唖",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%94%96",
+      "occurrences": [
+        {
+          "file": "p320.txt",
+          "line": 4,
+          "word": "唖然とする"
+        }
+      ]
+    },
+    {
+      "character": "嘩",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%98%A9",
+      "occurrences": [
+        {
+          "file": "p314.txt",
+          "line": 28,
+          "word": "喧嘩を売る"
+        }
+      ]
+    },
+    {
+      "character": "噂",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%99%82",
+      "occurrences": [
+        {
+          "file": "p290.txt",
+          "line": 16,
+          "word": "噂"
+        },
+        {
+          "file": "p324.txt",
+          "line": 36,
+          "word": "噂をすれば影がさす"
+        }
+      ]
+    },
+    {
+      "character": "噌",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%99%8C",
+      "occurrences": [
+        {
+          "file": "p318.txt",
+          "line": 15,
+          "word": "手前味噌を並べる"
+        }
+      ]
+    },
+    {
+      "character": "揉",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E6%8F%89",
+      "occurrences": [
+        {
+          "file": "p319.txt",
+          "line": 21,
+          "word": "気を揉む"
+        },
+        {
+          "file": "p53.txt",
+          "line": 19,
+          "word": "揉める"
+        }
+      ]
+    },
+    {
+      "character": "眩",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E7%9C%A9",
+      "occurrences": [
+        {
+          "file": "p302.txt",
+          "line": 42,
+          "word": "眩しい"
+        },
+        {
+          "file": "p323.txt",
+          "line": 34,
+          "word": "目眩がする"
+        }
+      ]
+    },
+    {
+      "character": "繋",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E7%B9%8B",
+      "occurrences": [
+        {
+          "file": "p55.txt",
+          "line": 15,
+          "word": "繋がる"
+        }
+      ]
+    },
+    {
+      "character": "詫",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%A9%AB",
+      "occurrences": [
+        {
+          "file": "p226.txt",
+          "line": 16,
+          "word": "詫びる"
+        }
+      ]
+    },
+    {
+      "character": "躇",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%BA%87",
+      "occurrences": [
+        {
+          "file": "p293.txt",
+          "line": 38,
+          "word": "躊躇"
+        }
+      ]
+    },
+    {
+      "character": "躊",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%BA%8A",
+      "occurrences": [
+        {
+          "file": "p293.txt",
+          "line": 38,
+          "word": "躊躇"
+        }
+      ]
+    },
+    {
+      "character": "辟",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%BE%9F",
+      "occurrences": [
+        {
+          "file": "p284.txt",
+          "line": 17,
+          "word": "辟易"
+        }
+      ]
+    },
+    {
+      "character": "錆",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E9%8C%86",
+      "occurrences": [
+        {
+          "file": "p324.txt",
+          "line": 8,
+          "word": "身から出た錆"
+        }
+      ]
+    },
+    {
+      "character": "髭",
+      "reason": "네이버 일본어사전 전체 및 단어 검색에서 한국한자 뜻·음 미확인",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E9%AB%AD",
+      "occurrences": [
+        {
+          "file": "p321.txt",
+          "line": 25,
+          "word": "髭を剃る"
+        }
+      ]
+    }
+  ]
+}
