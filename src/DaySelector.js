@@ -337,7 +337,95 @@ const HACKERS_N3_GROUPS = [
   ],
 ];
 
-
+const JPT1000_VOL1_GROUPS = [
+  [
+    { id: 'p52.txt', name: 'p52' },
+    { id: 'p53.txt', name: 'p53' },
+    { id: 'p54.txt', name: 'p54' },
+    { id: 'p55.txt', name: 'p55' },
+    { id: 'p56.txt', name: 'p56' },
+    { id: 'p57.txt', name: 'p57' },
+    { id: 'p58.txt', name: 'p58' },
+    { id: 'p59.txt', name: 'p59' },
+  ],
+  [
+    { id: 'p109.txt', name: 'p109' },
+    { id: 'p110.txt', name: 'p110' },
+    { id: 'p111.txt', name: 'p111' },
+    { id: 'p112.txt', name: 'p112' },
+    { id: 'p113.txt', name: 'p113' },
+    { id: 'p114.txt', name: 'p114' },
+    { id: 'p115.txt', name: 'p115' },
+    { id: 'p116.txt', name: 'p116' },
+  ],
+  [
+    { id: 'p166.txt', name: 'p166' },
+    { id: 'p167.txt', name: 'p167' },
+    { id: 'p168.txt', name: 'p168' },
+    { id: 'p169.txt', name: 'p169' },
+    { id: 'p170.txt', name: 'p170' },
+    { id: 'p171.txt', name: 'p171' },
+    { id: 'p172.txt', name: 'p172' },
+    { id: 'p173.txt', name: 'p173' },
+  ],
+  [
+    { id: 'p225.txt', name: 'p225' },
+    { id: 'p226.txt', name: 'p226' },
+    { id: 'p227.txt', name: 'p227' },
+    { id: 'p228.txt', name: 'p228' },
+    { id: 'p229.txt', name: 'p229' },
+    { id: 'p230.txt', name: 'p230' },
+    { id: 'p231.txt', name: 'p231' },
+    { id: 'p232.txt', name: 'p232' },
+  ],
+  [
+    { id: 'p281.txt', name: 'p281' },
+    { id: 'p282.txt', name: 'p282' },
+    { id: 'p283.txt', name: 'p283' },
+    { id: 'p284.txt', name: 'p284' },
+    { id: 'p285.txt', name: 'p285' },
+    { id: 'p286.txt', name: 'p286' },
+    { id: 'p287.txt', name: 'p287' },
+    { id: 'p288.txt', name: 'p288' },
+  ],
+  [
+    { id: 'p290.txt', name: '1자 한자 (1)' },
+    { id: 'p291.txt', name: '1자 한자 (2)' },
+    { id: 'p292.txt', name: '2자 한자 (1)' },
+    { id: 'p293.txt', name: '2자 한자 (2)' },
+    { id: 'p294.txt', name: '빈출 동사 (1)' },
+    { id: 'p295.txt', name: '빈출 동사 (2)' },
+    { id: 'p296.txt', name: '빈출 복합 동사' },
+    { id: 'p297.txt', name: '빈출 부사 (1)' },
+    { id: 'p298.txt', name: '빈출 부사 (2)' },
+    { id: 'p299.txt', name: '빈출 가타카나어 (1)' },
+    { id: 'p300.txt', name: '빈출 가타카나어 (2)' },
+    { id: 'p301.txt', name: '빈출 い형용사 (1)' },
+    { id: 'p302.txt', name: '빈출 い형용사 (2)' },
+    { id: 'p303.txt', name: '빈출 な형용사 (1)' },
+    { id: 'p304.txt', name: '빈출 な형용사 (2)' },
+    { id: 'p305.txt', name: '빈출 의성어·의태어' },
+    { id: 'p306.txt', name: '빈출 문법표현 - N3·N4·N5' },
+    { id: 'p307.txt', name: '빈출 문법표현 - N2 (1)' },
+    { id: 'p308.txt', name: '빈출 문법표현 - N2 (2)' },
+    { id: 'p309.txt', name: '빈출 문법표현 - N2 (3)' },
+    { id: 'p310.txt', name: '빈출 문법표현 - N2 (4)' },
+    { id: 'p311.txt', name: '빈출 문법표현 - N1 (1)' },
+    { id: 'p312.txt', name: '빈출 문법표현 - N1 (2)' },
+    { id: 'p313.txt', name: '빈출 문법표현 - N1 (3)' },
+    { id: 'p314.txt', name: '빈출 표현 (1)' },
+    { id: 'p315.txt', name: '빈출 표현 (2)' },
+    { id: 'p316.txt', name: '빈출 표현 (3)' },
+    { id: 'p317.txt', name: '빈출 표현 (4)' },
+    { id: 'p318.txt', name: '빈출 표현 (5)' },
+    { id: 'p319.txt', name: '빈출 표현 (6)' },
+    { id: 'p320.txt', name: '빈출 표현 (7)' },
+    { id: 'p321.txt', name: '빈출 표현 (8)' },
+    { id: 'p322.txt', name: '빈출 표현 (9)' },
+    { id: 'p323.txt', name: '빈출 표현 (10)' },
+    { id: 'p324.txt', name: '빈출 표현 (11)' },
+  ],
+];
 
 
 
@@ -356,19 +444,19 @@ const TOEIC_FILES = Array.from({ length: 30 }, (_, i) => ({
   name: `Day ${i + 1}`
 }));
 
-// public/jpt_1000_vol1에 TXT를 넣고 아래 목록에 { id: '파일명.txt', name: '표시 이름' }을 추가합니다.
-const JPT_1000_VOL1_GROUPS = [
-  [],
-];
-
 const GROUPS = {
-  jpt_1000_vol1: JPT_1000_VOL1_GROUPS,
-  kanji: KANJI_GROUPS, japanese: JAPANESE_GROUPS, joayo: JOAYO_GROUPS,
-  hackers_n3: HACKERS_N3_GROUPS, darakwon_n3: DARAKWON_N3_GROUPS,
-  darakwon_n4: DARAKWON_N4_GROUPS, toeic: [TOEIC_FILES],
+  japanese: JAPANESE_GROUPS, 
+  joayo: JOAYO_GROUPS,
+  hackers_n3: HACKERS_N3_GROUPS, 
+  darakwon_n3: DARAKWON_N3_GROUPS,
+  darakwon_n4: DARAKWON_N4_GROUPS, 
+  jpt1000_vol1: JPT1000_VOL1_GROUPS,
+  
+  kanji: KANJI_GROUPS, 
+  toeic: [TOEIC_FILES],
 };
 const GROUP_LABELS = {
-  jpt_1000_vol1: ['교재 어휘'],
+  jpt1000_vol1: ['최신기출 1', '최신기출 2', '최신기출 3', '최신기출 4', '최신기출 5', '빈출 어휘 및 표현'],
   japanese: ['개인 메모', '', '', '기초 어휘 · 문법', '', '', 'N4 필수어휘', 'N3 읽기', 'N3 비슷한 단어', 'N3 품사별 어휘', '민나 교재', '민나 문제'],
   kanji: ['9급', '8급', '7급', '6급', '5급', '4급', '모아보기 · 복습'],
   joayo: ['좋아요 下', '좋아요 4', '한자 단어'],

@@ -4,7 +4,7 @@ import './StudyMenu.css';
 
 export const CATEGORIES = [
   { id: 'japanese', name: '일본어', detail: '기초 어휘부터 N3 문법까지', mark: 'あ' },
-  { id: 'jpt_1000_vol1', name: 'JPT 1000제 vol.1', detail: '교재와 함께하는 JPT 어휘 복습', mark: 'JPT' },
+  { id: 'jpt1000_vol1', name: 'JPT 1000제 vol.1', detail: '교재와 함께하는 JPT 어휘 복습', mark: 'JPT' },
   { id: 'hackers_n3', name: '해커스 N3', detail: '페이지별로 차근차근', mark: 'N3' },
   { id: 'darakwon_n3', name: '다락원 N3', detail: '문제와 어휘를 함께', mark: 'N3' },
   { id: 'darakwon_n4', name: '다락원 N4', detail: '기본기를 단단하게', mark: 'N4' },

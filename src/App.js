@@ -6,6 +6,7 @@ import KANJIQuiz from './KANJIQuiz';
 import TOEICQuiz from './TOEICQuiz';
 import JAPANESEQuiz from './JAPANESEQuiz';
 import JOAYOQuiz from './JOAYOQuiz';
+import JPT1000_VOL1 from './JPT1000_VOL1';
 import DARAKWON_N3 from './DARAKWON_N3';
 import DARAKWON_N4 from './DARAKWON_N4';
 import HACKERS_N3 from './HACKERS_N3';
@@ -26,8 +27,8 @@ function QuizWrapper() {
     return <JAPANESEQuiz category={category} fileName={fileName} onBack={handleBack} />;
   } else if (category === 'joayo') {
     return <JOAYOQuiz category={category} fileName={fileName} onBack={handleBack} />;
-  } else if (category === 'jpt_1000_vol1') {
-    return <HACKERS_N3 category={category} fileName={fileName} onBack={handleBack} label="JAPANESE · JPT 1000제 vol.1" />;
+  } else if (category === 'jpt1000_vol1') {
+    return <JPT1000_VOL1 category={category} fileName={fileName} onBack={handleBack} />;
   } else if (category === 'hackers_n3') {
     return <HACKERS_N3 category={category} fileName={fileName} onBack={handleBack} />;
   } else if (category === 'darakwon_n3') {
