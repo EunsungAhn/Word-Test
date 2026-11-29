@@ -1,0 +1,33 @@
+{
+  "rows": 11141,
+  "files": 184,
+  "unique_words": 5072,
+  "unique_word_reading_pairs": 5213,
+  "issues": 869,
+  "reason_counts": {
+    "fewer_than_four_columns": 100,
+    "missing_meaning": 100,
+    "non_kana_reading": 867,
+    "extra_nonempty_columns": 1,
+    "placeholder_or_html": 1,
+    "missing_reading": 1
+  },
+  "multiple_readings": 140,
+  "kanji_entries": 1328,
+  "kanji_pending": [
+    "剥",
+    "噌",
+    "噛",
+    "畫",
+    "眩",
+    "舉",
+    "萬",
+    "蛛",
+    "蜘",
+    "蝉",
+    "蝿",
+    "蟻",
+    "躾"
+  ],
+  "kanji_source_conflicts": []
+}

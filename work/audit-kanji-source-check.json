@@ -1,0 +1,342 @@
+[
+  {
+    "character": "殺",
+    "stored": {
+      "koreanHanja": "殺",
+      "reading": "죽일 살/감할 살, 빠를 쇄, 맴 도는 모양 설, 윗사람 죽일 시",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/cb942112c93940c1ade9121b28def1c8",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "殺",
+        "reading": "죽일 살/감할 살, 빠를 쇄, 맴 도는 모양 설, 윗사람 죽일 시"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "契",
+    "stored": {
+      "koreanHanja": "契",
+      "reading": "맺을 계, 새길 결, 부족 이름 글, 사람 이름 설",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/2d652ca893db44f1910fad40efda20f5",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "契",
+        "reading": "맺을 계, 새길 결, 부족 이름 글, 사람 이름 설"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "射",
+    "stored": {
+      "koreanHanja": "射",
+      "reading": "쏠 사, 벼슬 이름 야, 맞힐 석, 싫어할 역",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/42a654fa0de147dda49a1d814e9b9964",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "射",
+        "reading": "쏠 사, 벼슬 이름 야, 맞힐 석, 싫어할 역"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "寧",
+    "stored": {
+      "koreanHanja": "寧",
+      "reading": "편안/편안할 녕(영), 편안/편안할 령(영)",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/1799ad3d80614fdd996f1e396c7b91e5",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "寧",
+        "reading": "편안/편안할 녕(영), 편안/편안할 령(영)"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "湯",
+    "stored": {
+      "koreanHanja": "湯",
+      "reading": "끓일 탕, 물이 세차게 흐를 상, 해돋이 양",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/421a21f160c44369ae77c6a05ceb60ed",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "湯",
+        "reading": "끓일 탕, 물이 세차게 흐를 상, 해돋이 양"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "反",
+    "stored": {
+      "koreanHanja": "反",
+      "reading": "돌이킬 반/돌아올 반, 뒤집을 번, 팔 판",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a1f4aacd695a4f59938816f101604334",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "反",
+        "reading": "돌이킬 반/돌아올 반, 뒤집을 번, 팔 판"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "食",
+    "stored": {
+      "koreanHanja": "食",
+      "reading": "밥 식/먹을 식, 먹이 사, 사람 이름 이",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/0c52f0c4f7224d12bddd34983b5fe5f2",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "食",
+        "reading": "밥 식/먹을 식, 먹이 사, 사람 이름 이"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "率",
+    "stored": {
+      "koreanHanja": "率",
+      "reading": "거느릴 솔, 비율 률(율), 우두머리 수",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/43db26bdffc344498e28d1e6668a84bd",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "率",
+        "reading": "거느릴 솔, 비율 률(율), 우두머리 수"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "楽",
+    "stored": {
+      "koreanHanja": "樂",
+      "reading": "즐길 락,풍류 락,좋아할 요",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/59e9425310fc43799fb636b8b72885c9",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "樂",
+        "reading": "즐길 락,풍류 락,좋아할 요"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "便",
+    "stored": {
+      "koreanHanja": "便",
+      "reading": "편할 편, 똥오줌 변",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/f19f6e5063a646d3ad123a0480098a92",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "便",
+        "reading": "편할 편, 똥오줌 변"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "考",
+    "stored": {
+      "koreanHanja": "考",
+      "reading": "생각할 고/살필 고",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ed19da8e10a44b9a87717f6116263b4e",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "考",
+        "reading": "생각할 고/살필 고"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "好",
+    "stored": {
+      "koreanHanja": "好",
+      "reading": "좋을 호",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5dc65da74a464eaba8f9d6433d7e8a37",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "好",
+        "reading": "좋을 호"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "駅",
+    "stored": {
+      "koreanHanja": "驛",
+      "reading": "정거장 역,역참 역",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ae3bffcae8ea48c0b6d29f9a9841a59b",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "驛",
+        "reading": "정거장 역,역참 역"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "学",
+    "stored": {
+      "koreanHanja": "學",
+      "reading": "배울 학",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d5dbf865fff347c18dfd62f8a1965939",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "學",
+        "reading": "배울 학"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "国",
+    "stored": {
+      "koreanHanja": "國",
+      "reading": "나라 국",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/ba326109a6cb46bbb20a173d793f7a1d",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "國",
+        "reading": "나라 국"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "内",
+    "stored": {
+      "koreanHanja": "內",
+      "reading": "안 내",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5173e9b416794994984d2ec3e6aca3bc",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "內",
+        "reading": "안 내"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "糸",
+    "stored": {
+      "koreanHanja": "絲",
+      "reading": "실 사",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a5fa0746e6724132ab248cd1ccb34dd5",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "絲",
+        "reading": "실 사"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "歳",
+    "stored": {
+      "koreanHanja": "歲",
+      "reading": "해세",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/3017a80fb15c4f21af7d01c7760a5fdf",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "歲",
+        "reading": "해세"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "労",
+    "stored": {
+      "koreanHanja": "勞",
+      "reading": "일할 로",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/3ff6c770f2734c1cb995dc49e249c89b",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "勞",
+        "reading": "일할 로"
+      }
+    ],
+    "matches": true
+  },
+  {
+    "character": "読",
+    "stored": {
+      "koreanHanja": "讀",
+      "reading": "읽을 독,구두 두",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/71620385bda246f4b2595704517ed72e",
+      "status": "verified",
+      "checkedAt": "2026-11-11"
+    },
+    "observed": [
+      {
+        "koreanHanja": "讀",
+        "reading": "읽을 독,구두 두"
+      }
+    ],
+    "matches": true
+  }
+]

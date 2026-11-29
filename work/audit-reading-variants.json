@@ -1,0 +1,3489 @@
+[
+  {
+    "word": "おかげで",
+    "variants": [
+      {
+        "reading": "덕분에",
+        "meanings": [
+          ""
+        ],
+        "occurrences": [
+          "public/japanese/0_N3문법_1.txt:6"
+        ]
+      },
+      {
+        "reading": "おかげで",
+        "meanings": [
+          "덕분에"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_12.txt:57"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "終わる",
+    "variants": [
+      {
+        "reading": "おわる; 다~하다",
+        "meanings": [
+          ""
+        ],
+        "occurrences": [
+          "public/japanese/0_N3문법_1.txt:7"
+        ]
+      },
+      {
+        "reading": "おわる",
+        "meanings": [
+          "끝나다"
+        ],
+        "occurrences": [
+          "public/japanese/0_동사.txt:5",
+          "public/japanese/2_민나교재_11-14과.txt:50",
+          "public/japanese/3_민나문제_1-10과.txt:9",
+          "public/japanese/5_N3_4_필수어휘_4.txt:56",
+          "public/darakwon_n4/N4_1장_문제1_3.txt:36",
+          "public/joayo/4_좋아요4_02.txt:13",
+          "public/joayo/4_좋아요4_05.txt:50"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "くらい",
+    "variants": [
+      {
+        "reading": "정도",
+        "meanings": [
+          ""
+        ],
+        "occurrences": [
+          "public/japanese/0_N3문법_1.txt:15"
+        ]
+      },
+      {
+        "reading": "暗い",
+        "meanings": [
+          "어둡다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제2_2.txt:14",
+          "public/darakwon_n4/N4_1장_문제2_3.txt:48"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "すぎる",
+    "variants": [
+      {
+        "reading": "너무~하다",
+        "meanings": [
+          ""
+        ],
+        "occurrences": [
+          "public/japanese/0_N3문법_2.txt:3"
+        ]
+      },
+      {
+        "reading": "過ぎる",
+        "meanings": [
+          "지나다, 통과하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_1.txt:34"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "途中",
+    "variants": [
+      {
+        "reading": "とちゅう; 도중",
+        "meanings": [
+          ""
+        ],
+        "occurrences": [
+          "public/japanese/0_N3문법_3.txt:25"
+        ]
+      },
+      {
+        "reading": "とちゅう",
+        "meanings": [
+          "도중"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_11_음독여러개3.txt:38",
+          "public/japanese/5_N3_37_명사9.txt:18"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "直す",
+    "variants": [
+      {
+        "reading": "なおす; 다시~ 하다",
+        "meanings": [
+          ""
+        ],
+        "occurrences": [
+          "public/japanese/0_N3문법_4.txt:4"
+        ]
+      },
+      {
+        "reading": "なおす",
+        "meanings": [
+          "(타V) 고치다",
+          "고치다"
+        ],
+        "occurrences": [
+          "public/japanese/0_자동사타동사2.txt:10",
+          "public/japanese/5_N3_27_닮은꼴4.txt:32",
+          "public/japanese/5_N3_39_동사1.txt:27",
+          "public/joayo/4_좋아요4_03.txt:10",
+          "public/joayo/4_좋아요4_07.txt:93"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "はじめる",
+    "variants": [
+      {
+        "reading": "하기 시작하다",
+        "meanings": [
+          ""
+        ],
+        "occurrences": [
+          "public/japanese/0_N3문법_5.txt:1"
+        ]
+      },
+      {
+        "reading": "始める",
+        "meanings": [
+          "시작하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제2_3.txt:86"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "方",
+    "variants": [
+      {
+        "reading": "~편",
+        "meanings": [
+          ""
+        ],
+        "occurrences": [
+          "public/japanese/0_N3문법_5.txt:5"
+        ]
+      },
+      {
+        "reading": "かた",
+        "meanings": [
+          "분"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제1_3.txt:44"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "きれいだ",
+    "variants": [
+      {
+        "reading": "きれいだ",
+        "meanings": [
+          "예쁘다",
+          "깨끗하다, 예쁘다"
+        ],
+        "occurrences": [
+          "public/japanese/0_나형용사.txt:6",
+          "public/darakwon_n4/N4_2장_7.txt:39",
+          "public/joayo/1_좋아요下_08.txt:47"
+        ]
+      },
+      {
+        "reading": "きれい",
+        "meanings": [
+          "깨끗하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_1.txt:17"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "静かだ",
+    "variants": [
+      {
+        "reading": "しずかだ",
+        "meanings": [
+          "조용하다"
+        ],
+        "occurrences": [
+          "public/japanese/0_나형용사.txt:10",
+          "public/japanese/2_민나교재_1-10과.txt:40",
+          "public/hackers_n3/p44-45.txt:62",
+          "public/hackers_n3/p98-99.txt:26"
+        ]
+      },
+      {
+        "reading": "しずくだ",
+        "meanings": [
+          "조용하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_7.txt:41"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "心配だ",
+    "variants": [
+      {
+        "reading": "しんぱいだ",
+        "meanings": [
+          "걱정이다",
+          "걱정스럽다",
+          "걱정됨"
+        ],
+        "occurrences": [
+          "public/japanese/0_나형용사.txt:16",
+          "public/japanese/5_N3_5_필수어휘_5.txt:51",
+          "public/hackers_n3/p120-121.txt:60",
+          "public/darakwon_n3/N3_1장_문제4_2.txt:30",
+          "public/darakwon_n3/N3_1장_문제4_2.txt:86"
+        ]
+      },
+      {
+        "reading": "しんぱい",
+        "meanings": [
+          "걱정이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_1.txt:78"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "大変だ",
+    "variants": [
+      {
+        "reading": "たいへんだ",
+        "meanings": [
+          "힘들다",
+          "힘듦"
+        ],
+        "occurrences": [
+          "public/japanese/0_나형용사.txt:19",
+          "public/japanese/2_민나교재_1-10과.txt:37",
+          "public/japanese/2_민나교재_15-17과.txt:68",
+          "public/hackers_n3/p120-121.txt:14",
+          "public/darakwon_n3/N3_1장_문제4_1.txt:88",
+          "public/darakwon_n3/N3_1장_문제4_2.txt:196",
+          "public/joayo/1_좋아요下_08.txt:27",
+          "public/joayo/1_좋아요下_08.txt:82",
+          "public/joayo/4_좋아요4_07.txt:19"
+        ]
+      },
+      {
+        "reading": "たいへん",
+        "meanings": [
+          "힘들다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_2.txt:135"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "入る",
+    "variants": [
+      {
+        "reading": "はいる",
+        "meanings": [
+          "들어가다",
+          "(자V) 들어오다",
+          "들어가지, 들어오다",
+          "들어갈다",
+          "들어가지"
+        ],
+        "occurrences": [
+          "public/japanese/0_동사.txt:22",
+          "public/japanese/0_자동사타동사2.txt:13",
+          "public/japanese/5_N3_4_필수어휘_4.txt:32",
+          "public/joayo/4_좋아요4_02.txt:35",
+          "public/joayo/4_좋아요4_04.txt:38",
+          "public/joayo/4_좋아요4_10.txt:86"
+        ]
+      },
+      {
+        "reading": "はい・る",
+        "meanings": [
+          "들어가(오)다"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_13.txt:24"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "良い",
+    "variants": [
+      {
+        "reading": "いい/よい",
+        "meanings": [
+          "좋다"
+        ],
+        "occurrences": [
+          "public/japanese/0_이형용사.txt:11"
+        ]
+      },
+      {
+        "reading": "よい",
+        "meanings": [
+          "좋다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:3"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "辛い",
+    "variants": [
+      {
+        "reading": "からい",
+        "meanings": [
+          "맵다"
+        ],
+        "occurrences": [
+          "public/japanese/0_이형용사.txt:51",
+          "public/japanese/5_N3_17_훈독여러개.txt:32",
+          "public/japanese/5_N3_5_필수어휘_5.txt:39",
+          "public/darakwon_n4/N4_2장_7.txt:14",
+          "public/joayo/1_좋아요下_06.txt:30",
+          "public/joayo/4_좋아요4_10.txt:20"
+        ]
+      },
+      {
+        "reading": "つらい",
+        "meanings": [
+          "힘들다, 괴롭다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_17_훈독여러개.txt:33"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "開く",
+    "variants": [
+      {
+        "reading": "あく",
+        "meanings": [
+          "(자V) 열리다",
+          "열리다"
+        ],
+        "occurrences": [
+          "public/japanese/0_자동사타동사2.txt:1",
+          "public/darakwon_n4/N4_2장_5.txt:2",
+          "public/joayo/4_좋아요4_03.txt:2"
+        ]
+      },
+      {
+        "reading": "ひらく",
+        "meanings": [
+          "(닫혀 있거나 접혀 있던 것을) 펴다, 펼치다 (행사를) 열다, 개최하다",
+          "열다, 개최하다",
+          "열다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_39_동사1.txt:6",
+          "public/darakwon_n4/N4_2장_6.txt:34",
+          "public/joayo/1_좋아요下_11.txt:20",
+          "public/joayo/1_좋아요下_11.txt:36"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "上げる",
+    "variants": [
+      {
+        "reading": "げる",
+        "meanings": [
+          "주다"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_1-10과.txt:26"
+        ]
+      },
+      {
+        "reading": "あげる",
+        "meanings": [
+          "올리다",
+          "주다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_23_비슷한의미3.txt:41",
+          "public/hackers_n3/p118-119.txt:4",
+          "public/darakwon_n4/N4_2장_5.txt:3"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "そして",
+    "variants": [
+      {
+        "reading": "そして",
+        "meanings": [
+          "그리고, 그러고 나서"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_1-10과.txt:32"
+        ]
+      },
+      {
+        "reading": "그리고",
+        "meanings": [
+          "그리고"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_3장_접속사.txt:5",
+          "public/joayo/1_좋아요下_05.txt:28"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "同じ",
+    "variants": [
+      {
+        "reading": "おなじ",
+        "meanings": [
+          "같다"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_1-10과.txt:49",
+          "public/joayo/4_좋아요4_01.txt:32"
+        ]
+      },
+      {
+        "reading": "おんなじ",
+        "meanings": [
+          "같은"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_11-14과.txt:54"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "すてきだ",
+    "variants": [
+      {
+        "reading": "すてきだ",
+        "meanings": [
+          "멋지다, 근사하다"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_11-14과.txt:32"
+        ]
+      },
+      {
+        "reading": "すてき",
+        "meanings": [
+          "멋지다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:19"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "止める",
+    "variants": [
+      {
+        "reading": "やめる",
+        "meanings": [
+          "그만두다"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_11-14과.txt:43"
+        ]
+      },
+      {
+        "reading": "とめる",
+        "meanings": [
+          "세우다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_23_비슷한의미3.txt:19",
+          "public/japanese/5_N3_4_필수어휘_4.txt:7"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "警官",
+    "variants": [
+      {
+        "reading": "けいかん",
+        "meanings": [
+          "경찰, 경관",
+          "경찰관"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_11-14과.txt:48",
+          "public/darakwon_n4/N4_2장_2.txt:13"
+        ]
+      },
+      {
+        "reading": "조선 시대, 서울에 있던 여러 관아의 벼슬을 통칭하던 말.",
+        "meanings": [
+          "경관"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:30"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "以上",
+    "variants": [
+      {
+        "reading": "いじょう",
+        "meanings": [
+          "이상"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_15-17과.txt:5",
+          "public/japanese/5_N3_1_필수어휘_1.txt:11",
+          "public/darakwon_n4/N4_1장_문제1_1.txt:4",
+          "public/joayo/4_좋아요4_03.txt:94"
+        ]
+      },
+      {
+        "reading": "수량이나 정도가 일정한 기준보다 많거나 나옴.",
+        "meanings": [
+          "이상"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:106"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "制度",
+    "variants": [
+      {
+        "reading": "せいど",
+        "meanings": [
+          "제도"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_15-17과.txt:40",
+          "public/japanese/5_N3_19_같은음독2.txt:35",
+          "public/darakwon_n3/N3_2장_7.txt:29"
+        ]
+      },
+      {
+        "reading": "관습이나 도덕, 법률 따위의 규범이나 사회 구조의 체계.",
+        "meanings": [
+          "제도"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:137"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "短期",
+    "variants": [
+      {
+        "reading": "たんき",
+        "meanings": [
+          "단기"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_15-17과.txt:44"
+        ]
+      },
+      {
+        "reading": "짧은 기간.",
+        "meanings": [
+          "단기"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:193"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "平和だ",
+    "variants": [
+      {
+        "reading": "へいわだ",
+        "meanings": [
+          "평화롭다"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_15-17과.txt:70"
+        ]
+      },
+      {
+        "reading": "へいわ",
+        "meanings": [
+          "평화롭다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:26"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "武士",
+    "variants": [
+      {
+        "reading": "ぶし",
+        "meanings": [
+          "무사"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_15-17과.txt:74"
+        ]
+      },
+      {
+        "reading": "무예를 익히어 그 방면에 종사하는 사람.",
+        "meanings": [
+          "무사"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:222"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "力士",
+    "variants": [
+      {
+        "reading": "りきし",
+        "meanings": [
+          "씨름꾼"
+        ],
+        "occurrences": [
+          "public/japanese/2_민나교재_18-19과.txt:35"
+        ]
+      },
+      {
+        "reading": "뛰어나게 힘이 센 사람.",
+        "meanings": [
+          "역사"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:83"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "楽だ",
+    "variants": [
+      {
+        "reading": "らくだ",
+        "meanings": [
+          "편하다",
+          "편하다, 쉽다",
+          "편함, 쉬움"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_10_음독여러개2.txt:25",
+          "public/japanese/5_N3_45_な형용사.txt:47",
+          "public/japanese/5_N3_5_필수어휘_5.txt:60",
+          "public/hackers_n3/p120-121.txt:67",
+          "public/hackers_n3/p148-149.txt:22",
+          "public/darakwon_n3/N3_1장_문제4_2.txt:187",
+          "public/joayo/1_좋아요下_08.txt:107"
+        ]
+      },
+      {
+        "reading": "くだ",
+        "meanings": [
+          "편하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_25_닮은꼴2.txt:7"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "正直だ",
+    "variants": [
+      {
+        "reading": "しょうじきだ",
+        "meanings": [
+          "정직하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_11_음독여러개3.txt:32",
+          "public/japanese/5_N3_12_음독여러개4.txt:13",
+          "public/hackers_n3/p148-149.txt:14",
+          "public/darakwon_n3/N3_1장_문제5_2.txt:91"
+        ]
+      },
+      {
+        "reading": "しょうじき",
+        "meanings": [
+          "정직하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:17"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "平気だ",
+    "variants": [
+      {
+        "reading": "へいきだ",
+        "meanings": [
+          "아무렇지 않다",
+          "아무렇지 않다, 걱정 없다, 태연하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_12_음독여러개4.txt:31",
+          "public/japanese/5_N3_45_な형용사.txt:27"
+        ]
+      },
+      {
+        "reading": "へいき",
+        "meanings": [
+          "괜찮다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_1.txt:65"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "空く",
+    "variants": [
+      {
+        "reading": "あく",
+        "meanings": [
+          "(자리·방이) 비다, (구멍이) 뚫리다",
+          "(안이) 비다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_17_훈독여러개.txt:9",
+          "public/japanese/5_N3_4_필수어휘_4.txt:34"
+        ]
+      },
+      {
+        "reading": "すく",
+        "meanings": [
+          "(도로·전철이) 비다, (배가) 고프다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_17_훈독여러개.txt:10"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "空",
+    "variants": [
+      {
+        "reading": "から",
+        "meanings": [
+          "내부가 비어있는 상태",
+          "(속이) 빔"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_17_훈독여러개.txt:11",
+          "public/darakwon_n3/N3_1장_문제2_1.txt:28",
+          "public/darakwon_n3/N3_1장_문제5_2.txt:36",
+          "public/darakwon_n3/N3_1장_문제5_2.txt:78"
+        ]
+      },
+      {
+        "reading": "そら",
+        "meanings": [
+          "하늘"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_17_훈독여러개.txt:12",
+          "public/japanese/5_N3_3_필수어휘_3.txt:4",
+          "public/darakwon_n4/N4_2장_3.txt:25",
+          "public/joayo/4_좋아요4_02.txt:24",
+          "public/joayo/4_좋아요4_08.txt:5"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "全員",
+    "variants": [
+      {
+        "reading": "ぜんいん",
+        "meanings": [
+          "전원"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_18_같은음독1.txt:5",
+          "public/darakwon_n3/N3_2장_7.txt:41"
+        ]
+      },
+      {
+        "reading": "소속된 인원의 전체.",
+        "meanings": [
+          "전원"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:129"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "過去",
+    "variants": [
+      {
+        "reading": "かこ",
+        "meanings": [
+          "과거"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_18_같은음독1.txt:11",
+          "public/japanese/5_N3_9_음독여러개1.txt:2",
+          "public/hackers_n3/p62-63.txt:11",
+          "public/darakwon_n3/N3_1장_문제1_1.txt:70",
+          "public/darakwon_n3/N3_1장_문제1_2.txt:42",
+          "public/darakwon_n3/N3_1장_문제1_2.txt:141",
+          "public/darakwon_n3/N3_1장_문제2_1.txt:13"
+        ]
+      },
+      {
+        "reading": "이미 지나간 때.",
+        "meanings": [
+          "과거"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:176"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "延期",
+    "variants": [
+      {
+        "reading": "えんき",
+        "meanings": [
+          "연기",
+          "연기(delay)"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_18_같은음독1.txt:30",
+          "public/japanese/5_N3_29_명사1.txt:6",
+          "public/hackers_n3/p32-33.txt:9",
+          "public/darakwon_n3/N3_1장_문제3_1.txt:104",
+          "public/darakwon_n3/N3_1장_문제5_2.txt:17"
+        ]
+      },
+      {
+        "reading": "정해진 기한을 뒤로 물려서 늘림.",
+        "meanings": [
+          "연기"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:87"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "家庭",
+    "variants": [
+      {
+        "reading": "かてい",
+        "meanings": [
+          "가정"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_1_필수어휘_1.txt:43",
+          "public/japanese/5_N3_20_같은음독3.txt:6",
+          "public/hackers_n3/p70-71.txt:59",
+          "public/darakwon_n3/N3_2장_2.txt:39",
+          "public/darakwon_n4/N4_2장_1.txt:56"
+        ]
+      },
+      {
+        "reading": "한 가족이 생활하는 집.",
+        "meanings": [
+          "가정"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:7"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "展示",
+    "variants": [
+      {
+        "reading": "てんじ",
+        "meanings": [
+          "전시"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_20_같은음독3.txt:16"
+        ]
+      },
+      {
+        "reading": "여러 가지 물품을 한곳에 벌여 놓고 보임.",
+        "meanings": [
+          "전시"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:127"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "熱心だ",
+    "variants": [
+      {
+        "reading": "ねっしんだ",
+        "meanings": [
+          "열심이다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_22_비슷한의미2.txt:20",
+          "public/japanese/5_N3_5_필수어휘_5.txt:55"
+        ]
+      },
+      {
+        "reading": "ねっしん",
+        "meanings": [
+          "열심이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제2_2.txt:29"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "訪問",
+    "variants": [
+      {
+        "reading": "ほうもん",
+        "meanings": [
+          "방문"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_25_닮은꼴2.txt:55",
+          "public/hackers_n3/p142-143.txt:13",
+          "public/darakwon_n3/N3_1장_문제5_2.txt:82"
+        ]
+      },
+      {
+        "reading": "어떤 사람이나 장소를 찾아가서 만나거나 봄.",
+        "meanings": [
+          "방문"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:231"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "複雑だ",
+    "variants": [
+      {
+        "reading": "ふくざつだ",
+        "meanings": [
+          "복잡하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_26_닮은꼴3.txt:13",
+          "public/japanese/5_N3_45_な형용사.txt:20",
+          "public/hackers_n3/p98-99.txt:34",
+          "public/darakwon_n4/N4_2장_7.txt:49"
+        ]
+      },
+      {
+        "reading": "ふくざつ",
+        "meanings": [
+          "복잡하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제2_2.txt:6",
+          "public/darakwon_n3/N3_1장_문제2_2.txt:30",
+          "public/darakwon_n3/N3_1장_문제3_2.txt:223"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "感想",
+    "variants": [
+      {
+        "reading": "かんそう",
+        "meanings": [
+          "감상"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_26_닮은꼴3.txt:16",
+          "public/japanese/5_N3_34_명사6.txt:17",
+          "public/hackers_n3/p64-65.txt:29",
+          "public/darakwon_n3/N3_2장_3.txt:1"
+        ]
+      },
+      {
+        "reading": "마음속에서 일어나는 느낌이나 생각.",
+        "meanings": [
+          "감상"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:11"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "理想",
+    "variants": [
+      {
+        "reading": "りそう",
+        "meanings": [
+          "이상"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_26_닮은꼴3.txt:19",
+          "public/darakwon_n3/N3_2장_13.txt:12"
+        ]
+      },
+      {
+        "reading": "생각할 수 있는 범위 안에서 가장 완전하다고 여겨지는 상태.",
+        "meanings": [
+          "이상"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:105"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "招待",
+    "variants": [
+      {
+        "reading": "しょうたい",
+        "meanings": [
+          "초대"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_26_닮은꼴3.txt:21",
+          "public/japanese/5_N3_2_필수어휘_2.txt:48"
+        ]
+      },
+      {
+        "reading": "어떤 모임에 참가해 줄 것을 청함.",
+        "meanings": [
+          "초대"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:290"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "不安だ",
+    "variants": [
+      {
+        "reading": "ふあんだ",
+        "meanings": [
+          "불안하다",
+          "불안함"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_26_닮은꼴3.txt:27",
+          "public/japanese/5_N3_5_필수어휘_5.txt:56",
+          "public/hackers_n3/p120-121.txt:59",
+          "public/hackers_n3/p44-45.txt:52",
+          "public/darakwon_n3/N3_1장_문제4_2.txt:29",
+          "public/darakwon_n3/N3_1장_문제4_2.txt:85"
+        ]
+      },
+      {
+        "reading": "ふあん",
+        "meanings": [
+          "불안하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_1.txt:77"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "偉大だ",
+    "variants": [
+      {
+        "reading": "いだいだ",
+        "meanings": [
+          "위대하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_27_닮은꼴4.txt:6"
+        ]
+      },
+      {
+        "reading": "いだい",
+        "meanings": [
+          "위대하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:7"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "感謝",
+    "variants": [
+      {
+        "reading": "かんしゃ",
+        "meanings": [
+          "감사"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_29_명사1.txt:29",
+          "public/darakwon_n3/N3_1장_문제4_2.txt:15"
+        ]
+      },
+      {
+        "reading": "고마움을 나타내는 인사.",
+        "meanings": [
+          "감사"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:10"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "乾燥",
+    "variants": [
+      {
+        "reading": "かんそう",
+        "meanings": [
+          "건조"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_29_명사1.txt:32",
+          "public/hackers_n3/p88-89.txt:17",
+          "public/darakwon_n3/N3_1장_문제3_2.txt:43",
+          "public/darakwon_n3/N3_1장_문제3_hard.txt:2"
+        ]
+      },
+      {
+        "reading": "말라서 습기가 없음.",
+        "meanings": [
+          "건조"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:26"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "救助",
+    "variants": [
+      {
+        "reading": "きゅうじょ",
+        "meanings": [
+          "구조"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_30_명사2.txt:9",
+          "public/hackers_n3/p00-hard1.txt:28",
+          "public/hackers_n3/p00-hard1.txt:84",
+          "public/hackers_n3/p36-37.txt:47"
+        ]
+      },
+      {
+        "reading": "재난 등 어려운 처지에 빠진 사람을 구해 줌.",
+        "meanings": [
+          "구조"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:183"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "指導",
+    "variants": [
+      {
+        "reading": "しどう",
+        "meanings": [
+          "지도",
+          "지도(guidance)"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_31_명사3.txt:8",
+          "public/hackers_n3/p00-hard1.txt:1",
+          "public/hackers_n3/p32-33.txt:36",
+          "public/joayo/4_좋아요4_05.txt:55"
+        ]
+      },
+      {
+        "reading": "어떤 목적이나 방향으로 남을 가르쳐 이끎.",
+        "meanings": [
+          "지도"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:155"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "報告",
+    "variants": [
+      {
+        "reading": "ほうこく",
+        "meanings": [
+          "보고"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_32_명사4.txt:34",
+          "public/hackers_n3/p142-143.txt:12",
+          "public/hackers_n3/p66-67.txt:42",
+          "public/darakwon_n3/N3_1장_문제3_1.txt:95",
+          "public/darakwon_n3/N3_1장_문제5_2.txt:13"
+        ]
+      },
+      {
+        "reading": "일에 관한 내용이나 결과를 말이나 글의 알림.",
+        "meanings": [
+          "보고"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:237"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "理解",
+    "variants": [
+      {
+        "reading": "りかい",
+        "meanings": [
+          "이해"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_33_명사5.txt:6",
+          "public/darakwon_n3/N3_2장_13.txt:11",
+          "public/joayo/1_좋아요下_09.txt:117"
+        ]
+      },
+      {
+        "reading": "사리를 분별하여 해석함.",
+        "meanings": [
+          "이해"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:110"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "現象",
+    "variants": [
+      {
+        "reading": "げんしょう",
+        "meanings": [
+          "현상"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_34_명사6.txt:33",
+          "public/hackers_n3/p32-33.txt:23",
+          "public/darakwon_n3/N3_2장_4.txt:5"
+        ]
+      },
+      {
+        "reading": "인간이 지각할 수 있는 사물의 모양과 상태.",
+        "meanings": [
+          "현상"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:309"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "在庫",
+    "variants": [
+      {
+        "reading": "ざいこ",
+        "meanings": [
+          "재고"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_35_명사7.txt:13"
+        ]
+      },
+      {
+        "reading": "창고 따위에 쌓여 있음.",
+        "meanings": [
+          "재고"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:118"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "最高",
+    "variants": [
+      {
+        "reading": "さいこう",
+        "meanings": [
+          "최고"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_35_명사7.txt:14",
+          "public/hackers_n3/p62-63.txt:61",
+          "public/darakwon_n3/N3_2장_5.txt:1",
+          "public/joayo/4_좋아요4_05.txt:76"
+        ]
+      },
+      {
+        "reading": "가장 높음.",
+        "meanings": [
+          "최고"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:292"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "事故",
+    "variants": [
+      {
+        "reading": "じこ",
+        "meanings": [
+          "사고"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_35_명사7.txt:26",
+          "public/hackers_n3/p40-41.txt:26",
+          "public/darakwon_n4/N4_2장_2.txt:61"
+        ]
+      },
+      {
+        "reading": "뜻밖에 일어난 불행한 일.",
+        "meanings": [
+          "사고"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:255"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "早朝",
+    "variants": [
+      {
+        "reading": "そうちょう",
+        "meanings": [
+          "조조, 이른 아침"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_36_명사8.txt:29"
+        ]
+      },
+      {
+        "reading": "あさはや",
+        "meanings": [
+          "아침 일찍"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_12.txt:9"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "利用",
+    "variants": [
+      {
+        "reading": "りょう",
+        "meanings": [
+          "이용"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_3_필수어휘_3.txt:56"
+        ]
+      },
+      {
+        "reading": "りよう",
+        "meanings": [
+          "이용"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제1_1.txt:65",
+          "public/darakwon_n4/N4_1장_문제1_2.txt:68"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "枯れる",
+    "variants": [
+      {
+        "reading": "かれる",
+        "meanings": [
+          "시들다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_40_동사2.txt:8",
+          "public/hackers_n3/p94-95.txt:12"
+        ]
+      },
+      {
+        "reading": "かれる(枯れる)",
+        "meanings": [
+          "마르다, 시들다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_2.txt:169"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "意外だ",
+    "variants": [
+      {
+        "reading": "いがいだ",
+        "meanings": [
+          "의외이다",
+          "의외다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:2",
+          "public/hackers_n3/p148-149.txt:10",
+          "public/hackers_n3/p98-99.txt:17"
+        ]
+      },
+      {
+        "reading": "いがい",
+        "meanings": [
+          "의외이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:6"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "確実だ",
+    "variants": [
+      {
+        "reading": "かくじつだ",
+        "meanings": [
+          "확실하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:3",
+          "public/hackers_n3/p00-tmp.txt:19",
+          "public/hackers_n3/p72-73.txt:59",
+          "public/hackers_n3/p98-99.txt:19"
+        ]
+      },
+      {
+        "reading": "かくじつ",
+        "meanings": [
+          "확실하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_1.txt:5",
+          "public/darakwon_n3/N3_1장_문제3_2.txt:51"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "重要だ",
+    "variants": [
+      {
+        "reading": "じゅうようだ",
+        "meanings": [
+          "중요하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:7",
+          "public/hackers_n3/p38-39.txt:57",
+          "public/hackers_n3/p44-45.txt:46"
+        ]
+      },
+      {
+        "reading": "じゅうよう",
+        "meanings": [
+          "중요하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:15"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "順調だ",
+    "variants": [
+      {
+        "reading": "じゅんちょうだ",
+        "meanings": [
+          "순조롭다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:9"
+        ]
+      },
+      {
+        "reading": "じゅんちょう",
+        "meanings": [
+          "순조롭다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:16"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "清潔だ",
+    "variants": [
+      {
+        "reading": "せいけつだ",
+        "meanings": [
+          "청결하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:10",
+          "public/hackers_n3/p148-149.txt:17",
+          "public/hackers_n3/p98-99.txt:29",
+          "public/darakwon_n3/N3_1장_문제5_2.txt:53",
+          "public/darakwon_n3/N3_1장_문제5_hard.txt:16"
+        ]
+      },
+      {
+        "reading": "せいけつ",
+        "meanings": [
+          "청결하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_2.txt:192",
+          "public/darakwon_n3/N3_1장_문제4_1.txt:7"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "正常だ",
+    "variants": [
+      {
+        "reading": "せいじょうだ",
+        "meanings": [
+          "정상이다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:11"
+        ]
+      },
+      {
+        "reading": "せいじょう",
+        "meanings": [
+          "정상이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_2.txt:53"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "退屈だ",
+    "variants": [
+      {
+        "reading": "たいくつだ",
+        "meanings": [
+          "따분하다",
+          "지루하다",
+          "지루함",
+          "심심하다, 지루하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:12",
+          "public/hackers_n3/p120-121.txt:51",
+          "public/darakwon_n3/N3_1장_문제4_1.txt:93",
+          "public/joayo/4_좋아요4_07.txt:46"
+        ]
+      },
+      {
+        "reading": "たいくつ",
+        "meanings": [
+          "따분하다",
+          "지루하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_1.txt:27",
+          "public/darakwon_n3/N3_1장_문제4_2.txt:39"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "派手だ",
+    "variants": [
+      {
+        "reading": "はでだ",
+        "meanings": [
+          "화려하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:19",
+          "public/hackers_n3/p98-99.txt:33"
+        ]
+      },
+      {
+        "reading": "はで",
+        "meanings": [
+          "화려하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_1.txt:42"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "効果的だ",
+    "variants": [
+      {
+        "reading": "こうかてきだ",
+        "meanings": [
+          "효과적이다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:33",
+          "public/hackers_n3/p44-45.txt:55",
+          "public/hackers_n3/p98-99.txt:24"
+        ]
+      },
+      {
+        "reading": "こうかてき",
+        "meanings": [
+          "효과적이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_1.txt:53"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "積極的だ",
+    "variants": [
+      {
+        "reading": "せっきょくてきだ",
+        "meanings": [
+          "적극적이다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:37",
+          "public/hackers_n3/p44-45.txt:58",
+          "public/hackers_n3/p66-67.txt:45",
+          "public/hackers_n3/p98-99.txt:30",
+          "public/joayo/4_좋아요4_08.txt:43"
+        ]
+      },
+      {
+        "reading": "せっきょくてき",
+        "meanings": [
+          "적극적이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_2.txt:25",
+          "public/darakwon_n3/N3_1장_문제3_2.txt:112"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "代表的だ",
+    "variants": [
+      {
+        "reading": "だいひょうてきだ",
+        "meanings": [
+          "대표적이다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:38",
+          "public/hackers_n3/p98-99.txt:32"
+        ]
+      },
+      {
+        "reading": "だいひょうてき",
+        "meanings": [
+          "대표적이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_2.txt:133"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "盛んだ",
+    "variants": [
+      {
+        "reading": "さかんだ",
+        "meanings": [
+          "성행하다, 활발하다",
+          "성하다, 번성하다",
+          "활발하다, 왕성하다",
+          "왕성함, 활발함",
+          "활발하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:41",
+          "public/hackers_n3/p148-149.txt:12",
+          "public/hackers_n3/p98-99.txt:25",
+          "public/darakwon_n3/N3_1장_문제5_1.txt:35",
+          "public/darakwon_n3/N3_1장_문제5_2.txt:23"
+        ]
+      },
+      {
+        "reading": "さかん",
+        "meanings": [
+          "번창하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_2.txt:132"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "不思議だ",
+    "variants": [
+      {
+        "reading": "ふしぎだ",
+        "meanings": [
+          "이상하다, 신기하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_45_な형용사.txt:45"
+        ]
+      },
+      {
+        "reading": "ふしぎ",
+        "meanings": [
+          "불가사의하다, 이상하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:24"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "じゅうぶん",
+    "variants": [
+      {
+        "reading": "じゅうぶん",
+        "meanings": [
+          "충분히",
+          "충분함, 충분히"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_46_부사.txt:28",
+          "public/darakwon_n4/N4_1장_문제3_3.txt:56"
+        ]
+      },
+      {
+        "reading": "十分",
+        "meanings": [
+          "충분함, 충분히"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_1.txt:31"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "得意だ",
+    "variants": [
+      {
+        "reading": "とくいだ",
+        "meanings": [
+          "잘하다, 특기이다",
+          "특히 잘하다",
+          "잘하다, 자신 있다",
+          "잘하다",
+          "잘하다, 자신이 있다",
+          "자신이 있고 잘하다"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_5_필수어휘_5.txt:53",
+          "public/hackers_n3/p120-121.txt:57",
+          "public/hackers_n3/p124-125.txt:32",
+          "public/hackers_n3/p148-149.txt:19",
+          "public/hackers_n3/p44-45.txt:50",
+          "public/darakwon_n3/N3_1장_문제1_2.txt:35",
+          "public/darakwon_n3/N3_1장_문제1_2.txt:165",
+          "public/darakwon_n4/N4_2장_7.txt:46",
+          "public/joayo/1_좋아요下_06.txt:37",
+          "public/joayo/4_좋아요4_08.txt:45"
+        ]
+      },
+      {
+        "reading": "とくい",
+        "meanings": [
+          "잘하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_1.txt:46"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "記事",
+    "variants": [
+      {
+        "reading": "きじ",
+        "meanings": [
+          "기사 (article)",
+          "기사"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_6_청음탁음반탁음.txt:15",
+          "public/japanese/tmp3.txt:3",
+          "public/darakwon_n3/N3_2장_3.txt:8"
+        ]
+      },
+      {
+        "reading": "사실을 적음. 또는 그런 글.",
+        "meanings": [
+          "기사"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:191"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "支給",
+    "variants": [
+      {
+        "reading": "しきゅう",
+        "meanings": [
+          "지급"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_6_청음탁음반탁음.txt:28",
+          "public/hackers_n3/p40-41.txt:7",
+          "public/darakwon_n3/N3_1장_문제1_2.txt:78",
+          "public/darakwon_n3/N3_1장_문제5_1.txt:44"
+        ]
+      },
+      {
+        "reading": "돈이나 물품 따위를 정하여진 몫만큼 내줌.",
+        "meanings": [
+          "지금"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:154"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "道路",
+    "variants": [
+      {
+        "reading": "どうろ",
+        "meanings": [
+          "도로"
+        ],
+        "occurrences": [
+          "public/japanese/5_N3_7_장음단음.txt:39",
+          "public/japanese/tmp3.txt:32",
+          "public/hackers_n3/p00-hard1.txt:32",
+          "public/hackers_n3/p36-37.txt:32",
+          "public/hackers_n3/p64-65.txt:44",
+          "public/darakwon_n3/N3_2장_9.txt:30"
+        ]
+      },
+      {
+        "reading": "사람, 차가 다니도록 만든 넓은 길.",
+        "meanings": [
+          "도로"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:205"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "素直だ",
+    "variants": [
+      {
+        "reading": "すなおだ",
+        "meanings": [
+          "솔직하다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p00-hard1.txt:74",
+          "public/hackers_n3/p44-45.txt:48"
+        ]
+      },
+      {
+        "reading": "すなお",
+        "meanings": [
+          "순진하다, 솔직하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:20"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "お金",
+    "variants": [
+      {
+        "reading": "かね",
+        "meanings": [
+          "돈"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p116-117.txt:14",
+          "public/joayo/1_좋아요下_14.txt:14"
+        ]
+      },
+      {
+        "reading": "おかね",
+        "meanings": [
+          "돈"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_2.txt:2",
+          "public/joayo/1_좋아요下_04.txt:23",
+          "public/joayo/1_좋아요下_08.txt:54"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "仕事に行く",
+    "variants": [
+      {
+        "reading": "しごとに行く",
+        "meanings": [
+          "일하러 가다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p118-119.txt:46"
+        ]
+      },
+      {
+        "reading": "しごとにいく",
+        "meanings": [
+          "일하러 가다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_2.txt:180"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "真剣だ",
+    "variants": [
+      {
+        "reading": "しんけんだ",
+        "meanings": [
+          "진지하다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p120-121.txt:47"
+        ]
+      },
+      {
+        "reading": "しんけん",
+        "meanings": [
+          "진심이다, 진지하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:18"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "とても上手だ",
+    "variants": [
+      {
+        "reading": "とてもじょうずだ",
+        "meanings": [
+          "매우 능숙하다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p120-121.txt:58"
+        ]
+      },
+      {
+        "reading": "とてもじょうず",
+        "meanings": [
+          "아주 잘하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_1.txt:56"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ベストだ",
+    "variants": [
+      {
+        "reading": "ベストだ",
+        "meanings": [
+          "베스트다, 가장 좋다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p120-121.txt:61"
+        ]
+      },
+      {
+        "reading": "ベスト",
+        "meanings": [
+          "최선이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_1.txt:50"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "お金を払う",
+    "variants": [
+      {
+        "reading": "かねをはらう",
+        "meanings": [
+          "돈을 내다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p124-125.txt:11"
+        ]
+      },
+      {
+        "reading": "おかねをはらう",
+        "meanings": [
+          "돈을 내다"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_07.txt:34"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "お腹がぺこぺこだ",
+    "variants": [
+      {
+        "reading": "おなかがぺこぺこだ",
+        "meanings": [
+          "배가 몹시 고프다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p124-125.txt:13"
+        ]
+      },
+      {
+        "reading": "おなかはぺこぺこだ",
+        "meanings": [
+          "배가 고프다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_2.txt:13"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "気に入る",
+    "variants": [
+      {
+        "reading": "きに入る",
+        "meanings": [
+          "마음에 들다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p124-125.txt:23"
+        ]
+      },
+      {
+        "reading": "きにいる",
+        "meanings": [
+          "마음에 들다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_5.txt:38"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "行き先",
+    "variants": [
+      {
+        "reading": "いきさき",
+        "meanings": [
+          "행선지, 목적지"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p140-141.txt:1"
+        ]
+      },
+      {
+        "reading": "ゆきさき",
+        "meanings": [
+          "행선지, 목적지"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제5_1.txt:30",
+          "public/darakwon_n3/N3_1장_문제5_2.txt:85"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "無事",
+    "variants": [
+      {
+        "reading": "ぶじ",
+        "meanings": [
+          "무사",
+          "무사함"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p34-35.txt:23",
+          "public/darakwon_n3/N3_2장_10.txt:40"
+        ]
+      },
+      {
+        "reading": "아무런 일이 없음.",
+        "meanings": [
+          "무사"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:221"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "使用",
+    "variants": [
+      {
+        "reading": "しよう",
+        "meanings": [
+          "사용"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p36-37.txt:19",
+          "public/darakwon_n3/N3_2장_6.txt:28"
+        ]
+      },
+      {
+        "reading": "일정한 목적이나 기능에 맞게 씀.",
+        "meanings": [
+          "사용"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:259"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "様々だ",
+    "variants": [
+      {
+        "reading": "さまざまだ",
+        "meanings": [
+          "여러 가지이다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p38-39.txt:20"
+        ]
+      },
+      {
+        "reading": "さまざま",
+        "meanings": [
+          "여러 가지이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:13"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "一般的だ",
+    "variants": [
+      {
+        "reading": "いっぱんてきだ",
+        "meanings": [
+          "일반적이다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p44-45.txt:53"
+        ]
+      },
+      {
+        "reading": "いっぱんてき",
+        "meanings": [
+          "일반적이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제2_1.txt:38",
+          "public/darakwon_n3/N3_1장_문제2_2.txt:9"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "消極的だ",
+    "variants": [
+      {
+        "reading": "しょうきょくてきだ",
+        "meanings": [
+          "소극적이다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p44-45.txt:57"
+        ]
+      },
+      {
+        "reading": "しょうきょくてき",
+        "meanings": [
+          "소극적이다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_1.txt:38"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "確かだ",
+    "variants": [
+      {
+        "reading": "たしかだ",
+        "meanings": [
+          "확실하다"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p44-45.txt:63",
+          "public/darakwon_n3/N3_1장_문제1_2.txt:29"
+        ]
+      },
+      {
+        "reading": "たしか",
+        "meanings": [
+          "확실하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제2_1.txt:46"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "紅葉",
+    "variants": [
+      {
+        "reading": "もみじ",
+        "meanings": [
+          "단풍"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p46-47.txt:30",
+          "public/hackers_n3/p72-73.txt:12"
+        ]
+      },
+      {
+        "reading": "こうよう",
+        "meanings": [
+          "단풍"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_05.txt:49"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "定員",
+    "variants": [
+      {
+        "reading": "ていいん",
+        "meanings": [
+          "정원"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p62-63.txt:4"
+        ]
+      },
+      {
+        "reading": "일정한 규정에 의하여 정한 인원.",
+        "meanings": [
+          "정원"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:135"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "表紙",
+    "variants": [
+      {
+        "reading": "ひょうし",
+        "meanings": [
+          "표지"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p62-63.txt:69"
+        ]
+      },
+      {
+        "reading": "책의 맨 앞뒤의 겉장.",
+        "meanings": [
+          "표지"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:303"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "改正",
+    "variants": [
+      {
+        "reading": "かいせい",
+        "meanings": [
+          "개정"
+        ],
+        "occurrences": [
+          "public/hackers_n3/p64-65.txt:19"
+        ]
+      },
+      {
+        "reading": "주로 문서의 내용 따위를 고쳐 바르게 함.",
+        "meanings": [
+          "개정"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:21"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "おる",
+    "variants": [
+      {
+        "reading": "折る",
+        "meanings": [
+          "접다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/0_tmp.txt:44",
+          "public/darakwon_n4/N4_1장_hard.txt:44",
+          "public/darakwon_n4/N4_1장_문제3_1.txt:16"
+        ]
+      },
+      {
+        "reading": "おる",
+        "meanings": [
+          "있다(いる의 겸양어)"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_5.txt:25"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "たしかだ",
+    "variants": [
+      {
+        "reading": "確かだ",
+        "meanings": [
+          "분명하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/0_tmp.txt:69",
+          "public/darakwon_n4/N4_1장_hard.txt:69",
+          "public/darakwon_n4/N4_1장_문제3_3.txt:70"
+        ]
+      },
+      {
+        "reading": "たしか",
+        "meanings": [
+          "확실하다, 정확하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:21"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ふく",
+    "variants": [
+      {
+        "reading": "ふく",
+        "meanings": [
+          "닦다, 훔치다",
+          "닦다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_1.txt:18",
+          "public/darakwon_n3/N3_1장_문제3_2.txt:55"
+        ]
+      },
+      {
+        "reading": "服",
+        "meanings": [
+          "옷"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제2_3.txt:99"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "清潔",
+    "variants": [
+      {
+        "reading": "せいけつ",
+        "meanings": [
+          "청결"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제3_2.txt:9"
+        ]
+      },
+      {
+        "reading": "맑고 깨끗함.",
+        "meanings": [
+          "청결"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:287"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "たのむ",
+    "variants": [
+      {
+        "reading": "たのむ",
+        "meanings": [
+          "주문하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_2.txt:149"
+        ]
+      },
+      {
+        "reading": "頼む",
+        "meanings": [
+          "부탁하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_1.txt:39",
+          "public/darakwon_n4/N4_1장_문제3_2.txt:44"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "おわる",
+    "variants": [
+      {
+        "reading": "おわる",
+        "meanings": [
+          "끝나다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_1장_문제4_2.txt:192"
+        ]
+      },
+      {
+        "reading": "終わる",
+        "meanings": [
+          "끝나다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제2_1.txt:18",
+          "public/darakwon_n4/N4_1장_문제2_3.txt:33"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "婦人",
+    "variants": [
+      {
+        "reading": "ふじん",
+        "meanings": [
+          "부인, 여성"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_11.txt:34"
+        ]
+      },
+      {
+        "reading": "결혼한 여자.",
+        "meanings": [
+          "부인"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:245"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "幸せだ",
+    "variants": [
+      {
+        "reading": "しあわせ",
+        "meanings": [
+          "행복하다"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_17.txt:14"
+        ]
+      },
+      {
+        "reading": "しあわせだ",
+        "meanings": [
+          "행복하다"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_08.txt:57",
+          "public/joayo/4_좋아요4_05.txt:18"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "昨日",
+    "variants": [
+      {
+        "reading": "さくじつ",
+        "meanings": [
+          "어제(きのう로도 읽음)"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_5.txt:9"
+        ]
+      },
+      {
+        "reading": "きのう",
+        "meanings": [
+          "어제"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_02.txt:1"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "前者",
+    "variants": [
+      {
+        "reading": "ぜんしゃ",
+        "meanings": [
+          "전자"
+        ],
+        "occurrences": [
+          "public/darakwon_n3/N3_2장_7.txt:48"
+        ]
+      },
+      {
+        "reading": "말하는 때 이전의 지나간 차례나 때.",
+        "meanings": [
+          "전자"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:131"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "よる",
+    "variants": [
+      {
+        "reading": "夜",
+        "meanings": [
+          "밤"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제2_1.txt:45",
+          "public/darakwon_n4/N4_1장_문제2_2.txt:46",
+          "public/darakwon_n4/N4_1장_문제2_3.txt:116"
+        ]
+      },
+      {
+        "reading": "よる",
+        "meanings": [
+          "들르다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_3.txt:115"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "のる",
+    "variants": [
+      {
+        "reading": "乗る",
+        "meanings": [
+          "타다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제2_3.txt:85"
+        ]
+      },
+      {
+        "reading": "のる",
+        "meanings": [
+          "실리다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_1.txt:56"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "あさい",
+    "variants": [
+      {
+        "reading": "あさい",
+        "meanings": [
+          "얕다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_1.txt:1"
+        ]
+      },
+      {
+        "reading": "浅い",
+        "meanings": [
+          "얕다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_2.txt:1"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "とまる",
+    "variants": [
+      {
+        "reading": "止まる",
+        "meanings": [
+          "멈추다, 멎다, 묵다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_1.txt:48"
+        ]
+      },
+      {
+        "reading": "とまる",
+        "meanings": [
+          "멈추다, 멎다, 묵다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_2.txt:42"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ふかい",
+    "variants": [
+      {
+        "reading": "ふかい",
+        "meanings": [
+          "깊다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_1.txt:61"
+        ]
+      },
+      {
+        "reading": "深い",
+        "meanings": [
+          "깊다"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_3.txt:98"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "じゅんび",
+    "variants": [
+      {
+        "reading": "じゅんび",
+        "meanings": [
+          "준비"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_2.txt:25"
+        ]
+      },
+      {
+        "reading": "準備",
+        "meanings": [
+          "준비"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_3.txt:57"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "チケット",
+    "variants": [
+      {
+        "reading": "チケット",
+        "meanings": [
+          "티켓"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_1장_문제3_3.txt:75"
+        ]
+      },
+      {
+        "reading": "ちけっと",
+        "meanings": [
+          "티켓"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_10.txt:12"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "お茶",
+    "variants": [
+      {
+        "reading": "おちゃ",
+        "meanings": [
+          "차, 녹차",
+          "차"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_1.txt:33",
+          "public/joayo/1_좋아요下_01.txt:29"
+        ]
+      },
+      {
+        "reading": "ちゃ",
+        "meanings": [
+          "차"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_14.txt:27"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "お祭り",
+    "variants": [
+      {
+        "reading": "おまつり",
+        "meanings": [
+          "축제"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_1.txt:38"
+        ]
+      },
+      {
+        "reading": "まつ",
+        "meanings": [
+          "축제"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_14.txt:18"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "歌手",
+    "variants": [
+      {
+        "reading": "かしゅ",
+        "meanings": [
+          "가수"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_1.txt:53",
+          "public/joayo/1_좋아요下_09.txt:51",
+          "public/joayo/4_좋아요4_01.txt:62"
+        ]
+      },
+      {
+        "reading": "노래 부르는 것이 직업인 사람.",
+        "meanings": [
+          "가수"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:3"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "アクセサリー",
+    "variants": [
+      {
+        "reading": "アクセサリー",
+        "meanings": [
+          "악세서리"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_9.txt:2"
+        ]
+      },
+      {
+        "reading": "あくせさりー",
+        "meanings": [
+          "액세서리"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_10.txt:32"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ケーキ",
+    "variants": [
+      {
+        "reading": "ケーキ",
+        "meanings": [
+          "케이크"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_9.txt:15",
+          "public/joayo/1_좋아요下_08.txt:32",
+          "public/joayo/1_좋아요下_09.txt:24"
+        ]
+      },
+      {
+        "reading": "けーき",
+        "meanings": [
+          "케이크"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_10.txt:37"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ソフト",
+    "variants": [
+      {
+        "reading": "ソフト",
+        "meanings": [
+          "소프트웨어",
+          "소프트"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_9.txt:38",
+          "public/joayo/1_좋아요下_06.txt:45"
+        ]
+      },
+      {
+        "reading": "そふと",
+        "meanings": [
+          "소프트웨어(ソフトウェア의 준말)"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_01.txt:8"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ピアノ",
+    "variants": [
+      {
+        "reading": "ピアノ",
+        "meanings": [
+          "피아노"
+        ],
+        "occurrences": [
+          "public/darakwon_n4/N4_2장_9.txt:60",
+          "public/joayo/1_좋아요下_06.txt:57",
+          "public/joayo/1_좋아요下_12.txt:67",
+          "public/joayo/1_좋아요下_12.txt:80"
+        ]
+      },
+      {
+        "reading": "ぴあの",
+        "meanings": [
+          "피아노"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_01.txt:5"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "家",
+    "variants": [
+      {
+        "reading": "うち",
+        "meanings": [
+          "집"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_01.txt:58"
+        ]
+      },
+      {
+        "reading": "いえ",
+        "meanings": [
+          "집"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_02.txt:11"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ネックレス",
+    "variants": [
+      {
+        "reading": "ネックレス",
+        "meanings": [
+          "목걸이"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_03.txt:46"
+        ]
+      },
+      {
+        "reading": "ねっくれす",
+        "meanings": [
+          "목걸이"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_10.txt:10"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "一人で",
+    "variants": [
+      {
+        "reading": "ひとりて",
+        "meanings": [
+          "혼자서"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_03.txt:91"
+        ]
+      },
+      {
+        "reading": "ひとりで",
+        "meanings": [
+          "혼자서"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_06.txt:32"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "お酒",
+    "variants": [
+      {
+        "reading": "おさけ",
+        "meanings": [
+          "술"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_08.txt:60"
+        ]
+      },
+      {
+        "reading": "さけ",
+        "meanings": [
+          "술"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_14.txt:16"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "スプーン",
+    "variants": [
+      {
+        "reading": "スプーン",
+        "meanings": [
+          "숟가락"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_08.txt:78"
+        ]
+      },
+      {
+        "reading": "すぷーん",
+        "meanings": [
+          "숟가락"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_01.txt:70"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "自分で",
+    "variants": [
+      {
+        "reading": "じぶんて",
+        "meanings": [
+          "자기가, 스스로"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_08.txt:101"
+        ]
+      },
+      {
+        "reading": "じぶんで",
+        "meanings": [
+          "스스로"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_12.txt:59"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "試験に受かる",
+    "variants": [
+      {
+        "reading": "しけんにかかる",
+        "meanings": [
+          "시험에 붙다"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_09.txt:34"
+        ]
+      },
+      {
+        "reading": "しけんにうかる",
+        "meanings": [
+          "시험에 붙다"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_04.txt:67"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "何か",
+    "variants": [
+      {
+        "reading": "なに",
+        "meanings": [
+          "무언가 / 뭔가"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_10.txt:1",
+          "public/joayo/1_좋아요下_10.txt:24"
+        ]
+      },
+      {
+        "reading": "なにか",
+        "meanings": [
+          "뭔가"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_11.txt:49"
+        ]
+      },
+      {
+        "reading": "なんか",
+        "meanings": [
+          "왠지, 뭔가"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_02.txt:10"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "プレゼント",
+    "variants": [
+      {
+        "reading": "ぷれぜんと",
+        "meanings": [
+          "선물",
+          "프레젠트"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_10.txt:2",
+          "public/joayo/1_좋아요下_10.txt:44"
+        ]
+      },
+      {
+        "reading": "プレゼント",
+        "meanings": [
+          "선물"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_15.txt:27"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "誰か",
+    "variants": [
+      {
+        "reading": "だれ",
+        "meanings": [
+          "누군가"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_10.txt:23"
+        ]
+      },
+      {
+        "reading": "だれか",
+        "meanings": [
+          "누군가"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_07.txt:17"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "パーティー",
+    "variants": [
+      {
+        "reading": "ぱーてぃー",
+        "meanings": [
+          "파티"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_10.txt:34"
+        ]
+      },
+      {
+        "reading": "パーティー",
+        "meanings": [
+          "파티, 잔치",
+          "파티"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_03.txt:76",
+          "public/joayo/4_좋아요4_10.txt:60"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "キャンプ場",
+    "variants": [
+      {
+        "reading": "キャンプじょう",
+        "meanings": [
+          "캠프장"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_11.txt:72"
+        ]
+      },
+      {
+        "reading": "きゃんぷじょう",
+        "meanings": [
+          "캠프장"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_11.txt:85"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "スキー場",
+    "variants": [
+      {
+        "reading": "スキーじょう",
+        "meanings": [
+          "스키장"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_11.txt:73"
+        ]
+      },
+      {
+        "reading": "すきーじょう",
+        "meanings": [
+          "스키장"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_11.txt:86"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "スケート場",
+    "variants": [
+      {
+        "reading": "スケートじょう",
+        "meanings": [
+          "스케이트장"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_11.txt:74"
+        ]
+      },
+      {
+        "reading": "すけーとじょう",
+        "meanings": [
+          "스케이트장"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_11.txt:87"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "テスト",
+    "variants": [
+      {
+        "reading": "テスト",
+        "meanings": [
+          "시험"
+        ],
+        "occurrences": [
+          "public/joayo/1_좋아요下_15.txt:13"
+        ]
+      },
+      {
+        "reading": "てすと",
+        "meanings": [
+          "시험"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_02.txt:2"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "アプリ",
+    "variants": [
+      {
+        "reading": "あぷり",
+        "meanings": [
+          "앱(アプリケーション의 준말)"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_01.txt:27"
+        ]
+      },
+      {
+        "reading": "アプリ",
+        "meanings": [
+          "앱"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_05.txt:52",
+          "public/joayo/4_좋아요4_08.txt:25"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "ジュース",
+    "variants": [
+      {
+        "reading": "じゅーす",
+        "meanings": [
+          "주스"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_01.txt:47"
+        ]
+      },
+      {
+        "reading": "ジュース",
+        "meanings": [
+          "주스"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_03.txt:80"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "お腹が空く",
+    "variants": [
+      {
+        "reading": "おなかがあく",
+        "meanings": [
+          "배가 고프다"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_02.txt:75"
+        ]
+      },
+      {
+        "reading": "おなかがすく",
+        "meanings": [
+          "배가 고프다"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_06.txt:39"
+        ]
+      }
+    ]
+  },
+  {
+    "word": "安全",
+    "variants": [
+      {
+        "reading": "あんぜん",
+        "meanings": [
+          "안전"
+        ],
+        "occurrences": [
+          "public/joayo/4_좋아요4_06.txt:56"
+        ]
+      },
+      {
+        "reading": "위험이 생기거나 사고가 날 염려가 없음.",
+        "meanings": [
+          "안전"
+        ],
+        "occurrences": [
+          "public/joayo/한자단어.txt:75"
+        ]
+      }
+    ]
+  }
+]

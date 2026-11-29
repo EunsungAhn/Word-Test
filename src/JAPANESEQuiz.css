@@ -80,3 +80,9 @@ body:has(.japanese-quiz) { margin: 0; }
   .jq-card { min-height: 320px; margin: 20px 0; padding-top: 30px; padding-bottom: 30px; }
   .jq-card:has(.jq-kanji) .jq-kanji { margin-top: 30px; }
 }
+
+/* Enlarge only the Japanese word; keep readings and meanings unchanged. */
+.jq-card h2[lang="ja"] { font-size: clamp(46.8px, 10.4vw, 78px); }
+@media (min-width: 900px) {
+  .jq-card h2[lang="ja"] { font-size: clamp(57.2px, 10.4vw, 93.6px); }
+}

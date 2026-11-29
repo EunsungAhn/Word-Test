@@ -1,0 +1,422 @@
+[
+  {
+    "category": "japanese",
+    "file": "public/japanese/2_민나교재_1-10과.txt",
+    "line": 26,
+    "columns": [
+      "26",
+      "上げる",
+      "げる",
+      "주다"
+    ],
+    "word": "上げる",
+    "reading": "げる",
+    "meaning": "주다",
+    "id": 191
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/3_민나문제_11-19과.txt",
+    "line": 3,
+    "columns": [
+      "3",
+      "両親]",
+      "りょうしん",
+      "부모, 양친"
+    ],
+    "word": "両親]",
+    "reading": "りょうしん",
+    "meaning": "부모, 양친",
+    "id": 441
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_17_훈독여러개.txt",
+    "line": 35,
+    "columns": [
+      "35",
+      "新ただ",
+      "あらただ",
+      "새롭다"
+    ],
+    "word": "新ただ",
+    "reading": "あらただ",
+    "meaning": "새롭다",
+    "id": 871
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_1_필수어휘_1.txt",
+    "line": 58,
+    "columns": [
+      "58",
+      "기분",
+      "きぶん",
+      "기분"
+    ],
+    "word": "기분",
+    "reading": "きぶん",
+    "meaning": "기분",
+    "id": 998
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_22_비슷한의미2.txt",
+    "line": 11,
+    "columns": [
+      "62",
+      "お祈り",
+      "おいのおり",
+      "기도"
+    ],
+    "word": "お祈り",
+    "reading": "おいのおり",
+    "meaning": "기도",
+    "id": 1086
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_24_닮은꼴1.txt",
+    "line": 6,
+    "columns": [
+      "6",
+      "立つ",
+      "たつ",
+      "(건물이) 서다, 지어지다"
+    ],
+    "word": "立つ",
+    "reading": "たつ",
+    "meaning": "(건물이) 서다, 지어지다",
+    "id": 1153
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_25_닮은꼴2.txt",
+    "line": 7,
+    "columns": [
+      "57",
+      "楽だ",
+      "くだ",
+      "편하다"
+    ],
+    "word": "楽だ",
+    "reading": "くだ",
+    "meaning": "편하다",
+    "id": 1194
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_27_닮은꼴4.txt",
+    "line": 21,
+    "columns": [
+      "173",
+      "駐車場",
+      "ちゅうしゃじょう",
+      "주차"
+    ],
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "meaning": "주차",
+    "id": 1274
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_32_명사4.txt",
+    "line": 23,
+    "columns": [
+      "125",
+      "발명",
+      "はつめい",
+      "발명"
+    ],
+    "word": "발명",
+    "reading": "はつめい",
+    "meaning": "발명",
+    "id": 1437
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_40_동사2.txt",
+    "line": 13,
+    "columns": [
+      "47",
+      "下げろ",
+      "さげる",
+      "내리다"
+    ],
+    "word": "下げろ",
+    "reading": "さげる",
+    "meaning": "내리다",
+    "id": 1687
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_42_복합동사1.txt",
+    "line": 22,
+    "columns": [
+      "22",
+      "取り付けろ",
+      "とりつける",
+      "(기계를) 달다, 설치하다"
+    ],
+    "word": "取り付けろ",
+    "reading": "とりつける",
+    "meaning": "(기계를) 달다, 설치하다",
+    "id": 1754
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_44_い형용사.txt",
+    "line": 27,
+    "columns": [
+      "27",
+      "だらしなくない",
+      "だらしなくない",
+      "칠칠치 못하다, 야무지지 못하다"
+    ],
+    "word": "だらしなくない",
+    "reading": "だらしなくない",
+    "meaning": "칠칠치 못하다, 야무지지 못하다",
+    "id": 1828
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_46_부사.txt",
+    "line": 22,
+    "columns": [
+      "22",
+      "前をもって",
+      "まえをもって",
+      "미리, 사전에"
+    ],
+    "word": "前をもって",
+    "reading": "まえをもって",
+    "meaning": "미리, 사전에",
+    "id": 1895
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/5_N3_4_필수어휘_4.txt",
+    "line": 32,
+    "columns": [
+      "212",
+      "入る",
+      "はいる",
+      "들어가지, 들어오다"
+    ],
+    "word": "入る",
+    "reading": "はいる",
+    "meaning": "들어가지, 들어오다",
+    "id": 1938
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/tmp3.txt",
+    "line": 59,
+    "columns": [
+      "161",
+      "直後",
+      "ちょくご",
+      "직후s"
+    ],
+    "word": "直後",
+    "reading": "ちょくご",
+    "meaning": "직후s",
+    "id": 2077
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/tmp3.txt",
+    "line": 60,
+    "columns": [
+      "162",
+      "直接",
+      "ちょくせつ",
+      "직접s"
+    ],
+    "word": "直接",
+    "reading": "ちょくせつ",
+    "meaning": "직접s",
+    "id": 2078
+  },
+  {
+    "category": "japanese",
+    "file": "public/japanese/tmp3.txt",
+    "line": 61,
+    "columns": [
+      "166",
+      "政治",
+      "せいじ",
+      "정치s"
+    ],
+    "word": "政治",
+    "reading": "せいじ",
+    "meaning": "정치s",
+    "id": 2079
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p116-117.txt",
+    "line": 12,
+    "columns": [
+      "12",
+      "渡ってはいけない",
+      "わたってははいけない",
+      "건너서는 안 된다"
+    ],
+    "word": "渡ってはいけない",
+    "reading": "わたってははいけない",
+    "meaning": "건너서는 안 된다",
+    "id": 2199
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p116-117.txt",
+    "line": 14,
+    "columns": [
+      "14",
+      "お金",
+      "かね",
+      "돈"
+    ],
+    "word": "お金",
+    "reading": "かね",
+    "meaning": "돈",
+    "id": 2201
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p116-117.txt",
+    "line": 55,
+    "columns": [
+      "55",
+      "テイクアウト",
+      "テイクアウト",
+      "테イクアウト"
+    ],
+    "word": "テイクアウト",
+    "reading": "テイクアウト",
+    "meaning": "테イクアウト",
+    "id": 2230
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p124-125.txt",
+    "line": 9,
+    "columns": [
+      "9",
+      "お金をあまり使わない",
+      "かねをあまりつかわない",
+      "돈을 그다지 쓰지 않는다"
+    ],
+    "word": "お金をあまり使わない",
+    "reading": "かねをあまりつかわない",
+    "meaning": "돈을 그다지 쓰지 않는다",
+    "id": 2419
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p124-125.txt",
+    "line": 11,
+    "columns": [
+      "11",
+      "お金を払う",
+      "かねをはらう",
+      "돈을 내다"
+    ],
+    "word": "お金を払う",
+    "reading": "かねをはらう",
+    "meaning": "돈을 내다",
+    "id": 2421
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p124-125.txt",
+    "line": 36,
+    "columns": [
+      "36",
+      "通ってははいけない",
+      "通ってははいけない",
+      "지나가면 안 된다"
+    ],
+    "word": "通ってははいけない",
+    "reading": "通ってははいけない",
+    "meaning": "지나가면 안 된다",
+    "id": 2443
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p124-125.txt",
+    "line": 51,
+    "columns": [
+      "51",
+      "夜が明ける",
+      "よるが明ける",
+      "날이 밝다"
+    ],
+    "word": "夜が明ける",
+    "reading": "よるが明ける",
+    "meaning": "날이 밝다",
+    "id": 2457
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p124-125.txt",
+    "line": 52,
+    "columns": [
+      "52",
+      "日のぼる",
+      "日のぼる",
+      "해가 뜨다"
+    ],
+    "word": "日のぼる",
+    "reading": "日のぼる",
+    "meaning": "해가 뜨다",
+    "id": 2458
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p148-149.txt",
+    "line": 6,
+    "columns": [
+      "6",
+      "だるい",
+      "だるい",
+      "나른하다, 지루하다"
+    ],
+    "word": "だるい",
+    "reading": "だるい",
+    "meaning": "나른하다, 지루하다",
+    "id": 2517
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p94-95.txt",
+    "line": 26,
+    "columns": [
+      "26",
+      "畳む",
+      "たたむ",
+      "접다, 개だ"
+    ],
+    "word": "畳む",
+    "reading": "たたむ",
+    "meaning": "접다, 개だ",
+    "id": 2916
+  },
+  {
+    "category": "hackers_n3",
+    "file": "public/hackers_n3/p96-97.txt",
+    "line": 15,
+    "columns": [
+      "15",
+      "吠える",
+      "ほえる",
+      "짓다"
+    ],
+    "word": "吠える",
+    "reading": "ほえる",
+    "meaning": "짓다",
+    "id": 2931
+  }
+]
