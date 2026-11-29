@@ -26,6 +26,8 @@ function QuizWrapper() {
     return <JAPANESEQuiz category={category} fileName={fileName} onBack={handleBack} />;
   } else if (category === 'joayo') {
     return <JOAYOQuiz category={category} fileName={fileName} onBack={handleBack} />;
+  } else if (category === 'jpt_1000_vol1') {
+    return <HACKERS_N3 category={category} fileName={fileName} onBack={handleBack} label="JAPANESE · JPT 1000제 vol.1" />;
   } else if (category === 'hackers_n3') {
     return <HACKERS_N3 category={category} fileName={fileName} onBack={handleBack} />;
   } else if (category === 'darakwon_n3') {

@@ -3,7 +3,7 @@ import QuizLayout from './QuizLayout';
 import KanjiWord from './KanjiWord';
 import kanjiEntries from './data/kanji.json';
 
-function HACKERS_N3({ category, fileName, onBack }) {
+function HACKERS_N3({ category, fileName, onBack, label = 'JAPANESE · 해커스 N3' }) {
   const [words, setWords] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [showMeaning, setShowMeaning] = useState(false);
@@ -80,7 +80,7 @@ function HACKERS_N3({ category, fileName, onBack }) {
 
   return (
     <QuizLayout
-      label="JAPANESE · 해커스 N3" language="ja"
+      label={label} language="ja"
       onBack={onBack} displayTitle={displayTitle} currentIndex={currentIndex}
       words={words} showMeaning={showMeaning} currentWord={currentWord}
       isLastWord={isLastWord} handleAction={handleAction} getButtonText={getButtonText}

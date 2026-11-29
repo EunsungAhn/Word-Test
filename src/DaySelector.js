@@ -356,12 +356,19 @@ const TOEIC_FILES = Array.from({ length: 30 }, (_, i) => ({
   name: `Day ${i + 1}`
 }));
 
+// public/jpt_1000_vol1에 TXT를 넣고 아래 목록에 { id: '파일명.txt', name: '표시 이름' }을 추가합니다.
+const JPT_1000_VOL1_GROUPS = [
+  [],
+];
+
 const GROUPS = {
+  jpt_1000_vol1: JPT_1000_VOL1_GROUPS,
   kanji: KANJI_GROUPS, japanese: JAPANESE_GROUPS, joayo: JOAYO_GROUPS,
   hackers_n3: HACKERS_N3_GROUPS, darakwon_n3: DARAKWON_N3_GROUPS,
   darakwon_n4: DARAKWON_N4_GROUPS, toeic: [TOEIC_FILES],
 };
 const GROUP_LABELS = {
+  jpt_1000_vol1: ['교재 어휘'],
   japanese: ['개인 메모', '', '', '기초 어휘 · 문법', '', '', 'N4 필수어휘', 'N3 읽기', 'N3 비슷한 단어', 'N3 품사별 어휘', '민나 교재', '민나 문제'],
   kanji: ['9급', '8급', '7급', '6급', '5급', '4급', '모아보기 · 복습'],
   joayo: ['좋아요 下', '좋아요 4', '한자 단어'],
@@ -389,6 +396,7 @@ function DaySelector({ category, onSelectFile, onBack }) {
         </section>
         <div className="sm-section-heading"><h2>학습 목록</h2><span aria-live="polite">{count}개의 단어장</span></div>
         <div className="sm-groups">
+          {category === 'jpt_1000_vol1' && count === 0 && <p className="sm-description">아직 등록된 단어장이 없습니다.</p>}
           {visibleGroups.map(({ index, files }) => (
             <section className="sm-group" key={index} aria-labelledby={`group-${index}`}>
               <h3 id={`group-${index}`}>{GROUP_LABELS[category]?.[index] || `학습 ${index + 1}`}</h3>
