@@ -545,6 +545,13 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
+  "促": {
+    "koreanHanja": "促",
+    "reading": "재촉할 촉, 악착스러울 착",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/39bdc6aa1edf4fb6bfd6712f666b0bec",
+    "status": "verified",
+    "checkedAt": "2026-11-30"
+  },
   "俗": {
     "koreanHanja": "俗",
     "reading": "풍속 속",
@@ -2787,6 +2794,13 @@
     "status": "verified",
     "checkedAt": "2026-11-29"
   },
+  "封": {
+    "koreanHanja": "封",
+    "reading": "봉할 봉",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d33a7676fe2b444198c3028ec08b5de7",
+    "status": "verified",
+    "checkedAt": "2026-11-30"
+  },
   "専": {
     "koreanHanja": "專",
     "reading": "오로지 전",
@@ -4704,6 +4718,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/47ce80c199614dcfb6b712135076d8ae",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "旋": {
+    "koreanHanja": "旋",
+    "reading": "돌 선",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/71c4e98cf0f240fa8f67cda8ff6dd6c4",
+    "status": "verified",
+    "checkedAt": "2026-11-30"
   },
   "族": {
     "koreanHanja": "族",
@@ -6757,13 +6778,6 @@
     "status": "verified",
     "checkedAt": "2026-11-11"
   },
-  "促": {
-    "koreanHanja": "促",
-    "reading": "재촉할 촉, 악착스러울 착",
-    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/39bdc6aa1edf4fb6bfd6712f666b0bec",
-    "status": "verified",
-    "checkedAt": "2026-11-30"
-  },
   "疎": {
     "koreanHanja": "疎",
     "reading": "성길 소",
@@ -8709,6 +8723,13 @@
     "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/5de3efde06954d03924c1bd0a2d48e13",
     "status": "verified",
     "checkedAt": "2026-11-11"
+  },
+  "裂": {
+    "koreanHanja": "裂",
+    "reading": "찢어질 렬(열)",
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a825508da9ab4084bf786d96ebc13226",
+    "status": "verified",
+    "checkedAt": "2026-11-30"
   },
   "装": {
     "koreanHanja": "裝",

@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import entries from './data/kanji.json';
 import pending from './data/kanji-pending.json';
+import { parseJapaneseWordLine } from './utils/parseJapaneseWordLine';
 
 test('every kanji in all Japanese textbooks has a sourced result or an explicit pending status', () => {
   const folders = ['japanese', 'hackers_n3', 'darakwon_n3', 'darakwon_n4', 'joayo', 'jpt1000_vol1'].map(category => path.join(process.cwd(), 'public', category));
@@ -9,7 +10,7 @@ test('every kanji in all Japanese textbooks has a sourced result or an explicit 
   for (const folder of folders) {
   for (const name of fs.readdirSync(folder).filter(name => name.endsWith('.txt'))) {
     for (const line of fs.readFileSync(path.join(folder, name), 'utf8').split(/\r?\n/)) {
-      const word = line.split('\t')[1] || '';
+      const { word } = parseJapaneseWordLine(line);
       for (const char of word.match(/[\u3400-\u9fff\uf900-\ufaff]/gu) || []) characters.add(char);
     }
   }

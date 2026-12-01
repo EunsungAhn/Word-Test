@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import QuizLayout from './QuizLayout';
 import KanjiWord from './KanjiWord';
 import kanjiEntries from './data/kanji.json';
+import { parseJapaneseWordLine } from './utils/parseJapaneseWordLine';
 
 function JPT1000_vol1({ category, fileName, onBack }) {
   const [words, setWords] = useState([]);
@@ -31,15 +32,7 @@ function JPT1000_vol1({ category, fileName, onBack }) {
         const parsedWords = text
           .split(/\r?\n/)
           .filter((line) => line.trim() !== '')
-          .map((line) => {
-            const [num, word, furigana, meaning] = line.split('\t');
-            return {
-              num: num ? num.trim() : '',
-              word: word ? word.trim() : '',
-              furigana: furigana ? furigana.trim() : '',
-              meaning: meaning ? meaning.trim() : '',
-            };
-          });
+          .map(parseJapaneseWordLine);
 
         setWords(shuffleArray(parsedWords));
         setLoading(false);

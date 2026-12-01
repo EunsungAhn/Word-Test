@@ -1,0 +1,128 @@
+{
+  "働": [
+    "public/japanese/0_동사.txt:17 働く",
+    "public/japanese/5_N3_21_비슷한의미1.txt:18 働く",
+    "public/hackers_n3/p70-71.txt:19 共働き",
+    "public/hackers_n3/p70-71.txt:20 働く",
+    "public/darakwon_n3/N3_2장_16.txt:10 働く",
+    "public/darakwon_n3/N3_2장_13.txt:29 労働",
+    "public/darakwon_n4/N4_1장_문제1_3.txt:131 働く",
+    "public/joayo/1_좋아요下_02.txt:32 働く",
+    "public/joayo/4_좋아요4_09.txt:46 働く",
+    "public/joayo/1_좋아요下_03.txt:77 働く",
+    "public/joayo/1_좋아요下_12.txt:27 働く",
+    "public/joayo/4_좋아요4_10.txt:41 働く",
+    "public/joayo/4_좋아요4_06.txt:15 働く",
+    "public/jpt1000_vol1/p57.txt:15 働く"
+  ],
+  "珊": [
+    "public/japanese/2_민나교재_11-14과.txt:28 珊瑚礁"
+  ],
+  "眩": [
+    "public/hackers_n3/p00-hard1.txt:70 眩しい",
+    "public/hackers_n3/p44-45.txt:22 眩しい",
+    "public/hackers_n3/p120-121.txt:29 眩しい",
+    "public/jpt1000_vol1/p302.txt:42 眩しい",
+    "public/jpt1000_vol1/p323.txt:34 目眩がする"
+  ],
+  "剥": [
+    "public/hackers_n3/p00-hard3.txt:20 剥く",
+    "public/hackers_n3/p96-97.txt:26 剥く",
+    "public/joayo/4_좋아요4_02.txt:46 剥く",
+    "public/jpt1000_vol1/p281.txt:12 剥く"
+  ],
+  "舉": [
+    "public/joayo/한자단어.txt:175 科舉"
+  ],
+  "畫": [
+    "public/joayo/한자단어.txt:213 動畫",
+    "public/joayo/한자단어.txt:276 聖畫"
+  ],
+  "萬": [
+    "public/joayo/한자단어.txt:215 萬石"
+  ],
+  "噛": [
+    "public/joayo/4_좋아요4_09.txt:49 噛む"
+  ],
+  "躾": [
+    "public/joayo/1_좋아요下_12.txt:41 躾"
+  ],
+  "噌": [
+    "public/joayo/1_좋아요下_08.txt:83 味噌汁",
+    "public/jpt1000_vol1/p318.txt:15 手前味噌を並べる"
+  ],
+  "蟻": [
+    "public/joayo/1_좋아요下_09.txt:127 アリ／蟻"
+  ],
+  "蝉": [
+    "public/joayo/1_좋아요下_09.txt:129 セミ／蝉"
+  ],
+  "蝿": [
+    "public/joayo/1_좋아요下_09.txt:133 ハエ／蝿"
+  ],
+  "蛛": [
+    "public/joayo/1_좋아요下_09.txt:136 クモ／蜘蛛"
+  ],
+  "蜘": [
+    "public/joayo/1_좋아요下_09.txt:136 クモ／蜘蛛"
+  ],
+  "封": [
+    "public/jpt1000_vol1/p58.txt:15 封鎖"
+  ],
+  "裂": [
+    "public/jpt1000_vol1/p58.txt:16 破裂"
+  ],
+  "嘩": [
+    "public/jpt1000_vol1/p314.txt:28 喧嘩を売る"
+  ],
+  "兜": [
+    "public/jpt1000_vol1/p317.txt:22 兜を脱ぐ"
+  ],
+  "詫": [
+    "public/jpt1000_vol1/p226.txt:16 詫びる"
+  ],
+  "斡": [
+    "public/jpt1000_vol1/p168.txt:20 斡旋"
+  ],
+  "旋": [
+    "public/jpt1000_vol1/p168.txt:20 斡旋"
+  ],
+  "辟": [
+    "public/jpt1000_vol1/p284.txt:17 辟易"
+  ],
+  "噂": [
+    "public/jpt1000_vol1/p290.txt:16 噂",
+    "public/jpt1000_vol1/p324.txt:36 噂をすれば影がさす"
+  ],
+  "揉": [
+    "public/jpt1000_vol1/p319.txt:21 気を揉む",
+    "public/jpt1000_vol1/p53.txt:19 揉める"
+  ],
+  "錆": [
+    "public/jpt1000_vol1/p324.txt:8 身から出た錆"
+  ],
+  "躇": [
+    "public/jpt1000_vol1/p293.txt:38 躊躇"
+  ],
+  "躊": [
+    "public/jpt1000_vol1/p293.txt:38 躊躇"
+  ],
+  "唖": [
+    "public/jpt1000_vol1/p320.txt:4 唖然とする"
+  ],
+  "髭": [
+    "public/jpt1000_vol1/p321.txt:25 髭を剃る"
+  ],
+  "匙": [
+    "public/jpt1000_vol1/p323.txt:2 匙を投げる"
+  ],
+  "冴": [
+    "public/jpt1000_vol1/p295.txt:10 冴える"
+  ],
+  "咎": [
+    "public/jpt1000_vol1/p295.txt:16 咎める"
+  ],
+  "繋": [
+    "public/jpt1000_vol1/p55.txt:15 繋がる"
+  ]
+}

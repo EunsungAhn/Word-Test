@@ -1,0 +1,344 @@
+{
+  "checkedAt": "2026-11-30",
+  "sourceCommit": "4fb154b",
+  "categories": [
+    "japanese",
+    "hackers_n3",
+    "darakwon_n3",
+    "darakwon_n4",
+    "joayo",
+    "jpt1000_vol1"
+  ],
+  "files": 264,
+  "rows": 13681,
+  "uniqueKanji": 1601,
+  "numberlessFiles": [
+    "public/jpt1000_vol1/p168.txt",
+    "public/jpt1000_vol1/p59.txt"
+  ],
+  "cause": "번호가 없는 3열 파일에서도 두 번째 열을 단어로 읽어 첫 번째 열의 한자를 누락함. 학습 파서와 검수 파서 모두 수정.",
+  "userAdded": {
+    "character": "促",
+    "reading": "재촉할 촉, 악착스러울 착",
+    "verifiedAgain": true,
+    "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/39bdc6aa1edf4fb6bfd6712f666b0bec"
+  },
+  "added": [
+    {
+      "character": "封",
+      "koreanHanja": "封",
+      "reading": "봉할 봉",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/d33a7676fe2b444198c3028ec08b5de7",
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "occurrences": [
+        "public/jpt1000_vol1/p58.txt:15 封鎖"
+      ]
+    },
+    {
+      "character": "裂",
+      "koreanHanja": "裂",
+      "reading": "찢어질 렬(열)",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/a825508da9ab4084bf786d96ebc13226",
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "occurrences": [
+        "public/jpt1000_vol1/p58.txt:16 破裂"
+      ]
+    },
+    {
+      "character": "旋",
+      "koreanHanja": "旋",
+      "reading": "돌 선",
+      "sourceUrl": "https://ja.dict.naver.com/#/entry/jako/71c4e98cf0f240fa8f67cda8ff6dd6c4",
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "occurrences": [
+        "public/jpt1000_vol1/p168.txt:20 斡旋"
+      ]
+    }
+  ],
+  "newlyFoundUnresolved": [
+    {
+      "character": "斡",
+      "occurrences": [
+        "public/jpt1000_vol1/p168.txt:20 斡旋"
+      ],
+      "reason": "네이버 이용자 등록 오픈사전만 발견. 정규 한국한자 훈음 미확인."
+    }
+  ],
+  "remainingUnresolved": [
+    {
+      "character": "働",
+      "occurrences": [
+        "public/japanese/0_동사.txt:17 働く",
+        "public/japanese/5_N3_21_비슷한의미1.txt:18 働く",
+        "public/hackers_n3/p70-71.txt:19 共働き",
+        "public/hackers_n3/p70-71.txt:20 働く",
+        "public/darakwon_n3/N3_2장_13.txt:29 労働",
+        "public/darakwon_n3/N3_2장_16.txt:10 働く",
+        "public/darakwon_n4/N4_1장_문제1_3.txt:131 働く",
+        "public/joayo/1_좋아요下_02.txt:32 働く",
+        "public/joayo/1_좋아요下_03.txt:77 働く",
+        "public/joayo/1_좋아요下_12.txt:27 働く",
+        "public/joayo/4_좋아요4_06.txt:15 働く",
+        "public/joayo/4_좋아요4_09.txt:46 働く",
+        "public/joayo/4_좋아요4_10.txt:41 働く",
+        "public/jpt1000_vol1/p57.txt:15 働く"
+      ],
+      "status": "dictionary-meaning-only",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%83%8D"
+    },
+    {
+      "character": "兜",
+      "occurrences": [
+        "public/jpt1000_vol1/p317.txt:22 兜を脱ぐ"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%85%9C"
+    },
+    {
+      "character": "冴",
+      "occurrences": [
+        "public/jpt1000_vol1/p295.txt:10 冴える"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%86%B4"
+    },
+    {
+      "character": "剥",
+      "occurrences": [
+        "public/hackers_n3/p00-hard3.txt:20 剥く",
+        "public/hackers_n3/p96-97.txt:26 剥く",
+        "public/joayo/4_좋아요4_02.txt:46 剥く",
+        "public/jpt1000_vol1/p281.txt:12 剥く"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%89%A5"
+    },
+    {
+      "character": "匙",
+      "occurrences": [
+        "public/jpt1000_vol1/p323.txt:2 匙を投げる"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%8C%99"
+    },
+    {
+      "character": "咎",
+      "occurrences": [
+        "public/jpt1000_vol1/p295.txt:16 咎める"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%92%8E"
+    },
+    {
+      "character": "唖",
+      "occurrences": [
+        "public/jpt1000_vol1/p320.txt:4 唖然とする"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%94%96"
+    },
+    {
+      "character": "嘩",
+      "occurrences": [
+        "public/jpt1000_vol1/p314.txt:28 喧嘩を売る"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%98%A9"
+    },
+    {
+      "character": "噂",
+      "occurrences": [
+        "public/jpt1000_vol1/p290.txt:16 噂",
+        "public/jpt1000_vol1/p324.txt:36 噂をすれば影がさす"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%99%82"
+    },
+    {
+      "character": "噌",
+      "occurrences": [
+        "public/joayo/1_좋아요下_08.txt:83 味噌汁",
+        "public/jpt1000_vol1/p318.txt:15 手前味噌を並べる"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%99%8C"
+    },
+    {
+      "character": "噛",
+      "occurrences": [
+        "public/joayo/4_좋아요4_09.txt:49 噛む"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E5%99%9B"
+    },
+    {
+      "character": "揉",
+      "occurrences": [
+        "public/jpt1000_vol1/p319.txt:21 気を揉む",
+        "public/jpt1000_vol1/p53.txt:19 揉める"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E6%8F%89"
+    },
+    {
+      "character": "斡",
+      "occurrences": [
+        "public/jpt1000_vol1/p168.txt:20 斡旋"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E6%96%A1"
+    },
+    {
+      "character": "珊",
+      "occurrences": [
+        "public/japanese/2_민나교재_11-14과.txt:28 珊瑚礁"
+      ],
+      "status": "dictionary-meaning-only",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E7%8F%8A"
+    },
+    {
+      "character": "畫",
+      "occurrences": [
+        "public/joayo/한자단어.txt:213 動畫",
+        "public/joayo/한자단어.txt:276 聖畫"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E7%95%AB"
+    },
+    {
+      "character": "眩",
+      "occurrences": [
+        "public/hackers_n3/p00-hard1.txt:70 眩しい",
+        "public/hackers_n3/p120-121.txt:29 眩しい",
+        "public/hackers_n3/p44-45.txt:22 眩しい",
+        "public/jpt1000_vol1/p302.txt:42 眩しい",
+        "public/jpt1000_vol1/p323.txt:34 目眩がする"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E7%9C%A9"
+    },
+    {
+      "character": "繋",
+      "occurrences": [
+        "public/jpt1000_vol1/p55.txt:15 繋がる"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E7%B9%8B"
+    },
+    {
+      "character": "舉",
+      "occurrences": [
+        "public/joayo/한자단어.txt:175 科舉"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%88%89"
+    },
+    {
+      "character": "萬",
+      "occurrences": [
+        "public/joayo/한자단어.txt:215 萬石"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%90%AC"
+    },
+    {
+      "character": "蛛",
+      "occurrences": [
+        "public/joayo/1_좋아요下_09.txt:136 クモ／蜘蛛"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%9B%9B"
+    },
+    {
+      "character": "蜘",
+      "occurrences": [
+        "public/joayo/1_좋아요下_09.txt:136 クモ／蜘蛛"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%9C%98"
+    },
+    {
+      "character": "蝉",
+      "occurrences": [
+        "public/joayo/1_좋아요下_09.txt:129 セミ／蝉"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%9D%89"
+    },
+    {
+      "character": "蝿",
+      "occurrences": [
+        "public/joayo/1_좋아요下_09.txt:133 ハエ／蝿"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%9D%BF"
+    },
+    {
+      "character": "蟻",
+      "occurrences": [
+        "public/joayo/1_좋아요下_09.txt:127 アリ／蟻"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%9F%BB"
+    },
+    {
+      "character": "詫",
+      "occurrences": [
+        "public/jpt1000_vol1/p226.txt:16 詫びる"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%A9%AB"
+    },
+    {
+      "character": "躇",
+      "occurrences": [
+        "public/jpt1000_vol1/p293.txt:38 躊躇"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%BA%87"
+    },
+    {
+      "character": "躊",
+      "occurrences": [
+        "public/jpt1000_vol1/p293.txt:38 躊躇"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%BA%8A"
+    },
+    {
+      "character": "躾",
+      "occurrences": [
+        "public/joayo/1_좋아요下_12.txt:41 躾"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%BA%BE"
+    },
+    {
+      "character": "辟",
+      "occurrences": [
+        "public/jpt1000_vol1/p284.txt:17 辟易"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E8%BE%9F"
+    },
+    {
+      "character": "錆",
+      "occurrences": [
+        "public/jpt1000_vol1/p324.txt:8 身から出た錆"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E9%8C%86"
+    },
+    {
+      "character": "髭",
+      "occurrences": [
+        "public/jpt1000_vol1/p321.txt:25 髭を剃る"
+      ],
+      "status": "pending",
+      "sourceUrl": "https://ja.dict.naver.com/#/search?query=%E9%AB%AD"
+    }
+  ]
+}
